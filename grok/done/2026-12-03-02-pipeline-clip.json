@@ -4,5 +4,11 @@
   "start_image": "grok/tests/2026-12-03-mug-still.jpg",
   "duration": 6,
   "resolution": "720p",
-  "out": "grok/tests/2026-12-03-mug-clip.mp4"
+  "out": "grok/tests/2026-12-03-mug-clip.mp4",
+  "outputs": [
+    "grok/tests/2026-12-03-mug-clip.mp4"
+  ],
+  "cost_usd": 0.85,
+  "model": "grok-imagine-video-1.5",
+  "finished_at": "2026-12-03T11:53:55+00:00"
 }
