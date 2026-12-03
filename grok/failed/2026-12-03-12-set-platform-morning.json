@@ -10,5 +10,7 @@
   "aspect_ratio": "9:16",
   "resolution": "2k",
   "quality": "medium",
-  "out": "grok/sets/candidates/platform-morning.jpg"
+  "out": "grok/sets/candidates/platform-morning.jpg",
+  "error": "_InactiveRpcError: <_InactiveRpcError of RPC that terminated with:\n\tstatus = StatusCode.RESOURCE_EXHAUSTED\n\tdetails = \"Stream removed (CLIENT: Received message larger than max (27122811 vs. 20971520))\"\n\tdebug_error_string = \"RESOURCE_EXHAUSTED:Stream removed (CLIENT: Received message larger than max (27122811 vs. 20971520))\"\n>",
+  "failed_at": "2026-12-03T13:08:08+00:00"
 }
