@@ -115,6 +115,7 @@ def main():
     ap.add_argument("--out", required=True)
     ap.add_argument("--then")
     ap.add_argument("--check")
+    ap.add_argument("--max", type=float, default=9.0, help="longest the clip may run, in seconds (default 9)")
     a = ap.parse_args()
     C = load_kit(a.kit)
 
@@ -129,7 +130,7 @@ def main():
     if not segs:
         sys.exit("no speech found in the clip")
     start = max(0.0, segs[0][0] - 0.3)
-    end = min(dur, segs[-1][1] + 0.45, start + 9.0)
+    end = min(dur, segs[-1][1] + 0.45, start + a.max)
     length = end - start
     caps = []
     for chunk in timings(a.line, segs, start, end):

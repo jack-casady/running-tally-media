@@ -1,0 +1,8 @@
+{
+  "kind": "video",
+  "prompt": "Animate this photo. Keep her face, hair, outfit, and the setting exactly as they are. She looks straight into the camera, smiles, and gives a small, friendly nod. She says, in the voice <AUDIO_0>, warm, dry and unhurried: \"Hi, I'm Tally. Twenty-three, Astoria, first real job, figuring out money in public. I'm a Lore and Ledger character, written with AI. The life is made up. The math is real.\" Natural handheld phone-camera feel with a very slow push in. Soft elevated-train platform ambience and a distant train rumble only. No music. No on-screen text, captions, subtitles, or logos.",
+  "start_image": "grok/refs/sets/n-platform.jpg",
+  "duration": 12,
+  "resolution": "720p",
+  "out": "grok/clips/2026-12-03-pinned-intro.mp4"
+}
