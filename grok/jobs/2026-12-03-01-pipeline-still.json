@@ -1,0 +1,6 @@
+{
+  "kind": "image",
+  "prompt": "Smartphone photo, first-person point of view of a 23-year-old woman living in Astoria, Queens, in early December: 6:50 a.m., steam rising off a speckled cream ceramic mug on the kitchen windowsill, a white cast-iron radiator with chipped paint below the window, a fire escape and a red-brick walk-up across the street, grey winter dawn. Casual, slightly imperfect framing, natural light, realistic phone-camera look with slight grain. No people's faces, no readable text, no logos or brand names. Vertical, 9:16.",
+  "aspect_ratio": "9:16",
+  "out": "grok/tests/2026-12-03-mug-still.jpg"
+}

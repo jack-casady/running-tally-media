@@ -1,0 +1,8 @@
+{
+  "kind": "video",
+  "prompt": "Animate this photo. Keep the mug, window, radiator and street exactly as they are. Steam curls slowly up from the mug, and a light snow begins to fall past the fire escape outside. Natural handheld phone-camera feel with a very slow push in toward the mug. Quiet room tone and the faint hiss of the radiator only. No music. No people. No on-screen text, captions, subtitles, or logos.",
+  "start_image": "grok/tests/2026-12-03-mug-still.jpg",
+  "duration": 6,
+  "resolution": "720p",
+  "out": "grok/tests/2026-12-03-mug-clip.mp4"
+}
