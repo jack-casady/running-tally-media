@@ -1,0 +1,10 @@
+{
+  "kind": "video",
+  "prompt": "Animate this photo. Keep her face, hair, outfit, and the setting exactly as they are. She looks straight into the camera, smiles, and gives a small, friendly nod. She says, in a warm, dry, slightly amused voice, mid-20s, American, unhurried: \"Hi Mark, it's Tally. Here's the plan to give me a face on Reels.\" Natural handheld phone-camera feel with a very slow push in. Soft elevated-train platform ambience and a distant train rumble only. No music. No on-screen text, captions, subtitles, or logos.",
+  "start_image": "grok/refs/anchor.jpg",
+  "start_crop": "9:16",
+  "focus_x": 0.5,
+  "duration": 6,
+  "resolution": "720p",
+  "out": "grok/tests/2026-12-03-mark-intro.mp4"
+}
