@@ -4,5 +4,11 @@
   "start_image": "grok/refs/sets/kitchen-radiator.jpg",
   "duration": 9,
   "resolution": "720p",
-  "out": "grok/clips/2026-12-03-intro-story-1-kitchen.mp4"
+  "out": "grok/clips/2026-12-03-intro-story-1-kitchen.mp4",
+  "outputs": [
+    "grok/clips/2026-12-03-intro-story-1-kitchen.mp4"
+  ],
+  "cost_usd": 1.27,
+  "model": "grok-imagine-video-1.5",
+  "finished_at": "2026-12-03T14:06:25+00:00"
 }

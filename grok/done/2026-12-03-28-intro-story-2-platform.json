@@ -4,5 +4,11 @@
   "start_image": "grok/refs/sets/n-platform.jpg",
   "duration": 9,
   "resolution": "720p",
-  "out": "grok/clips/2026-12-03-intro-story-2-platform.mp4"
+  "out": "grok/clips/2026-12-03-intro-story-2-platform.mp4",
+  "outputs": [
+    "grok/clips/2026-12-03-intro-story-2-platform.mp4"
+  ],
+  "cost_usd": 1.27,
+  "model": "grok-imagine-video-1.5",
+  "finished_at": "2026-12-03T14:07:51+00:00"
 }

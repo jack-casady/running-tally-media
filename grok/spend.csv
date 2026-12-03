@@ -13,3 +13,8 @@ finished_at,job,kind,model,outputs,cost_usd,cost_source
 2026-12-03T13:15:57+00:00,2026-12-03-24-set-bodega,image,grok-imagine-image-2.0,grok/sets/candidates/bodega-1.jpg grok/sets/candidates/bodega-2.jpg grok/sets/candidates/bodega-3.jpg,0.8100,xai
 2026-12-03T13:16:50+00:00,2026-12-03-25-set-ditmars-happy-hour,image,grok-imagine-image-2.0,grok/sets/candidates/ditmars-happy-hour-1.jpg grok/sets/candidates/ditmars-happy-hour-2.jpg grok/sets/candidates/ditmars-happy-hour-3.jpg,0.8100,xai
 2026-12-03T13:42:37+00:00,2026-12-03-26-pinned-intro,video,grok-imagine-video-1.5,grok/clips/2026-12-03-pinned-intro.mp4,1.6900,xai
+2026-12-03T14:06:25+00:00,2026-12-03-27-intro-story-1-kitchen,video,grok-imagine-video-1.5,grok/clips/2026-12-03-intro-story-1-kitchen.mp4,1.2700,xai
+2026-12-03T14:07:51+00:00,2026-12-03-28-intro-story-2-platform,video,grok-imagine-video-1.5,grok/clips/2026-12-03-intro-story-2-platform.mp4,1.2700,xai
+2026-12-03T14:08:56+00:00,2026-12-03-29-intro-story-3-desk,video,grok-imagine-video-1.5,grok/clips/2026-12-03-intro-story-3-desk.mp4,1.2700,xai
+2026-12-03T14:09:56+00:00,2026-12-03-30-intro-story-4-bodega,video,grok-imagine-video-1.5,grok/clips/2026-12-03-intro-story-4-bodega.mp4,1.2700,xai
+2026-12-03T14:10:54+00:00,2026-12-03-31-intro-story-5-bar,video,grok-imagine-video-1.5,grok/clips/2026-12-03-intro-story-5-bar.mp4,1.2700,xai
