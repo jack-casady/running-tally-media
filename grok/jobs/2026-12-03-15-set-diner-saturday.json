@@ -1,0 +1,14 @@
+{
+  "kind": "image",
+  "prompt": "Use the woman in the reference images. Keep her face exactly the same: eye shape, eyebrows, freckles, nose, lips, hairline, and messy dark-brown updo. She looks 23. Do not change her features, age, or build. Saturday morning at the counter of an old Greek diner in Astoria, a heather-grey hooded sweatshirt under a navy wool peacoat, a thick white diner mug of coffee in front of her, chrome counter and vinyl stools softly behind her, bright window light, no menu boards in frame. She looks straight into the camera with a small, closed-mouth smile, as if she is about to say something, framed from the waist up with her face in the upper third of the frame. Realistic phone-camera photo, natural light, slight grain. No readable text, no signs, no logos, no brand names, no other people's faces. Vertical, 9:16.",
+  "refs": [
+    "grok/refs/anchor.jpg",
+    "grok/refs/three-quarter.jpg",
+    "grok/refs/profile.jpg"
+  ],
+  "n": 3,
+  "aspect_ratio": "9:16",
+  "resolution": "2k",
+  "quality": "medium",
+  "out": "grok/sets/candidates/diner-saturday.jpg"
+}

@@ -1,0 +1,14 @@
+{
+  "kind": "image",
+  "prompt": "Use the woman in the reference images. Keep her face exactly the same: eye shape, eyebrows, freckles, nose, lips, hairline, and messy dark-brown updo. She looks 23. Do not change her features, age, or build. Early December evening in her small walk-up kitchen in Astoria, Queens, sitting at a two-person table, an oversized cream cable-knit sweater, a speckled cream ceramic mug and a black-and-white marbled composition notebook on the table, a chipped white cast-iron radiator under the window behind her, fire escapes and brick buildings outside, warm lamp light. She looks straight into the camera with a small, closed-mouth smile, as if she is about to say something, framed from the waist up with her face in the upper third of the frame. Realistic phone-camera photo, natural light, slight grain. No readable text, no signs, no logos, no brand names, no other people's faces. Vertical, 9:16.",
+  "refs": [
+    "grok/refs/anchor.jpg",
+    "grok/refs/three-quarter.jpg",
+    "grok/refs/profile.jpg"
+  ],
+  "n": 3,
+  "aspect_ratio": "9:16",
+  "resolution": "2k",
+  "quality": "medium",
+  "out": "grok/sets/candidates/kitchen-night.jpg"
+}

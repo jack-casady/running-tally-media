@@ -1,0 +1,14 @@
+{
+  "kind": "image",
+  "prompt": "Use the woman in the reference images. Keep her face exactly the same: eye shape, eyebrows, freckles, nose, lips, hairline, and messy dark-brown updo. She looks 23. Do not change her features, age, or build. A grey winter morning on the elevated N train platform in Astoria, Queens, her coral oversized vintage blazer over a white T-shirt, a cream knit scarf, a cream canvas tote on her shoulder, low brick rooftops and water towers behind her, overcast sky. She looks straight into the camera with a small, closed-mouth smile, as if she is about to say something, framed from the waist up with her face in the upper third of the frame. Realistic phone-camera photo, natural light, slight grain. No readable text, no signs, no logos, no brand names, no other people's faces. Vertical, 9:16.",
+  "refs": [
+    "grok/refs/anchor.jpg",
+    "grok/refs/three-quarter.jpg",
+    "grok/refs/profile.jpg"
+  ],
+  "n": 3,
+  "aspect_ratio": "9:16",
+  "resolution": "2k",
+  "quality": "medium",
+  "out": "grok/sets/candidates/platform-morning.jpg"
+}
