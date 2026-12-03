@@ -84,6 +84,10 @@ def caption(C, chunk):
     base = Image.new("RGBA", (W, H), (0, 0, 0, 0))
     d = ImageDraw.Draw(base)
     lines = C.wrap(d, chunk["text"], f, R - L - 80)
+    if len(lines) >= 2 and len(lines[-1].split()) == 1 and len(lines[-2].split()) >= 3:
+        # no single word left alone on the last line: move one word down
+        prev, last = lines[-2].rsplit(" ", 1)
+        lines[-2:] = [prev, last + " " + lines[-1]]
     lh = 72
     y0 = 1190 - max(0, len(lines) - 2) * lh
     words, highlights = [], []
