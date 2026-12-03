@@ -6,5 +6,11 @@
   "duration": 8,
   "prompt": "Animate this photo. Keep her face, hair, outfit, and the setting exactly as they are. She stops writing, looks up from the notebook to the camera, and gives a small, dry smile. She says, in a warm, dry, slightly amused voice, mid-20s, American, unhurried: \"Cyber Monday on my card? It charges twenty-four percent. Here's what that actually costs me.\" Natural handheld phone-camera feel with a very slow push in. Quiet room tone and a faint radiator hiss only. No music. No on-screen text, captions, subtitles, or logos.",
   "resolution": "720p",
-  "out": "grok/tests/2026-12-03-hook-720p.mp4"
+  "out": "grok/tests/2026-12-03-hook-720p.mp4",
+  "outputs": [
+    "grok/tests/2026-12-03-hook-720p.mp4"
+  ],
+  "cost_usd": 1.13,
+  "model": "grok-imagine-video-1.5",
+  "finished_at": "2026-12-03T11:58:06+00:00"
 }
