@@ -1,0 +1,8 @@
+{
+  "kind": "video",
+  "prompt": "Animate this photo. Keep her face, hair, outfit, and the setting exactly as they are. She sets down her beer and looks straight into the camera, warm and plain. She says, in the voice <AUDIO_0>, warm, dry and unhurried: \"Full disclosure: I'm a character, written with AI by the people at Lore and Ledger. My life is made up. The math isn't.\" Natural handheld phone-camera feel, like a video she filmed herself, with a very slow push in. Very low, distant bar murmur far in the background only, no voices close to the camera. No music. No on-screen text, captions, subtitles, or logos.",
+  "start_image": "grok/refs/sets/ditmars-happy-hour.jpg",
+  "duration": 9,
+  "resolution": "720p",
+  "out": "grok/clips/2026-12-03-intro-story-5-bar.mp4"
+}

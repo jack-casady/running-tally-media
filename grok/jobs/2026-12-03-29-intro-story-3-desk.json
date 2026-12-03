@@ -1,0 +1,8 @@
+{
+  "kind": "video",
+  "prompt": "Animate this photo. Keep her face, hair, outfit, and the setting exactly as they are. She turns from her laptop to the camera and leans back a little, relaxed. She says, in the voice <AUDIO_0>, warm, dry and unhurried: \"So every Tuesday and Friday, I write it all down on Substack. Running Tally. The real math, one chart, zero finance bros.\" Natural handheld phone-camera feel, like a video she filmed herself, with a very slow push in. Quiet empty-office room tone only. No music. No on-screen text, captions, subtitles, or logos.",
+  "start_image": "grok/refs/sets/agency-desk.jpg",
+  "duration": 9,
+  "resolution": "720p",
+  "out": "grok/clips/2026-12-03-intro-story-3-desk.mp4"
+}

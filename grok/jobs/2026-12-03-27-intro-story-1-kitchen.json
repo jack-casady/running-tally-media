@@ -1,0 +1,8 @@
+{
+  "kind": "video",
+  "prompt": "Animate this photo. Keep her face, hair, outfit, and the setting exactly as they are. She looks up from her notebook to the camera and gives a small, dry smile. She says, in the voice <AUDIO_0>, warm, dry and unhurried: \"Hi, I'm Tally. Twenty-three, Astoria, first real job. This fall I had a salary, a radiator with opinions, and zero dollars saved.\" Natural handheld phone-camera feel, like a video she filmed herself, with a very slow push in. Quiet apartment room tone and a faint radiator hiss and clank only. No music. No on-screen text, captions, subtitles, or logos.",
+  "start_image": "grok/refs/sets/kitchen-radiator.jpg",
+  "duration": 9,
+  "resolution": "720p",
+  "out": "grok/clips/2026-12-03-intro-story-1-kitchen.mp4"
+}

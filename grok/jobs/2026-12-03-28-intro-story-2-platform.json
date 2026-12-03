@@ -1,0 +1,8 @@
+{
+  "kind": "video",
+  "prompt": "Animate this photo. Keep her face, hair, outfit, and the setting exactly as they are. She looks straight into the camera, a little wry, as if confessing something. She says, in the voice <AUDIO_0>, warm, dry and unhurried: \"Which got me doing the math. Rent, fourteen-fifty. My card, twenty-four percent. Mom still pays my phone plan. Thirty-five dollars.\" Natural handheld phone-camera feel, like a video she filmed herself, with a very slow push in. Soft elevated-train platform ambience and a distant train rumble only. No music. No on-screen text, captions, subtitles, or logos.",
+  "start_image": "grok/refs/sets/n-platform.jpg",
+  "duration": 9,
+  "resolution": "720p",
+  "out": "grok/clips/2026-12-03-intro-story-2-platform.mp4"
+}

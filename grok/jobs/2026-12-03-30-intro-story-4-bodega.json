@@ -1,0 +1,8 @@
+{
+  "kind": "video",
+  "prompt": "Animate this photo. Keep her face, hair, outfit, and the setting exactly as they are. She lifts her iced coffee a little toward the camera with a guilty smile. The cat stays asleep on the newspapers and does not move. She says, in the voice <AUDIO_0>, warm, dry and unhurried: \"I'm not an expert. I'm one week ahead of you, and I show my work. Sal says this is my third coffee today.\" Natural handheld phone-camera feel, like a video she filmed herself, with a very slow push in. A quiet corner-store hum and a refrigerator buzz only. No music. No on-screen text, captions, subtitles, or logos.",
+  "start_image": "grok/refs/sets/bodega.jpg",
+  "duration": 9,
+  "resolution": "720p",
+  "out": "grok/clips/2026-12-03-intro-story-4-bodega.mp4"
+}
