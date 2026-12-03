@@ -10,5 +10,13 @@
   "aspect_ratio": "9:16",
   "resolution": "2k",
   "quality": "medium",
-  "out": "grok/sets/candidates/ditmars-happy-hour.jpg"
+  "out": "grok/sets/candidates/ditmars-happy-hour.jpg",
+  "outputs": [
+    "grok/sets/candidates/ditmars-happy-hour-1.jpg",
+    "grok/sets/candidates/ditmars-happy-hour-2.jpg",
+    "grok/sets/candidates/ditmars-happy-hour-3.jpg"
+  ],
+  "cost_usd": 0.81,
+  "model": "grok-imagine-image-2.0",
+  "finished_at": "2026-12-03T13:16:50+00:00"
 }

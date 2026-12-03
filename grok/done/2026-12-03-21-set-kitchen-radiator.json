@@ -10,5 +10,13 @@
   "aspect_ratio": "9:16",
   "resolution": "2k",
   "quality": "medium",
-  "out": "grok/sets/candidates/kitchen-radiator.jpg"
+  "out": "grok/sets/candidates/kitchen-radiator.jpg",
+  "outputs": [
+    "grok/sets/candidates/kitchen-radiator-1.jpg",
+    "grok/sets/candidates/kitchen-radiator-2.jpg",
+    "grok/sets/candidates/kitchen-radiator-3.jpg"
+  ],
+  "cost_usd": 0.81,
+  "model": "grok-imagine-image-2.0",
+  "finished_at": "2026-12-03T13:13:25+00:00"
 }
