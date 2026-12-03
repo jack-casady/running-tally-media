@@ -5,3 +5,4 @@ finished_at,job,kind,model,outputs,cost_usd,cost_source
 2026-12-03T11:58:43+00:00,2026-12-03-04-voice-ara,video,grok-imagine-video-1.5,grok/tests/2026-12-03-voice-ara.mp4,0.6500,xai
 2026-12-03T11:59:23+00:00,2026-12-03-04-voice-iris,video,grok-imagine-video-1.5,grok/tests/2026-12-03-voice-iris.mp4,0.6500,xai
 2026-12-03T12:00:08+00:00,2026-12-03-04-voice-lumen,video,grok-imagine-video-1.5,grok/tests/2026-12-03-voice-lumen.mp4,0.6500,xai
+2026-12-03T12:02:44+00:00,2026-12-03-05-mark-intro,video,grok-imagine-video-1.5,grok/tests/2026-12-03-mark-intro.mp4,0.8500,xai
