@@ -18,3 +18,4 @@ finished_at,job,kind,model,outputs,cost_usd,cost_source
 2026-12-03T14:08:56+00:00,2026-12-03-29-intro-story-3-desk,video,grok-imagine-video-1.5,grok/clips/2026-12-03-intro-story-3-desk.mp4,1.2700,xai
 2026-12-03T14:09:56+00:00,2026-12-03-30-intro-story-4-bodega,video,grok-imagine-video-1.5,grok/clips/2026-12-03-intro-story-4-bodega.mp4,1.2700,xai
 2026-12-03T14:10:54+00:00,2026-12-03-31-intro-story-5-bar,video,grok-imagine-video-1.5,grok/clips/2026-12-03-intro-story-5-bar.mp4,1.2700,xai
+2026-12-03T14:14:21+00:00,2026-12-03-32-intro-story-5-bar-take2,video,grok-imagine-video-1.5,grok/clips/2026-12-03-intro-story-5-bar-take2.mp4,1.2700,xai
