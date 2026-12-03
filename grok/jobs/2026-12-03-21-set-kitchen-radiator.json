@@ -1,0 +1,14 @@
+{
+  "kind": "image",
+  "prompt": "Use the woman in the reference images. Keep her face exactly the same: eye shape, eyebrows, freckles, nose, lips, hairline, and messy dark-brown updo. She looks 23. Do not change her features, age, or build. December evening in her small fourth-floor walk-up kitchen off Ditmars Boulevard in Astoria, Queens, sitting at the two-person kitchen table, wearing an oversized heather-grey crewneck sweatshirt and small gold hoop earrings, a battered black-and-white marbled composition notebook open to blank pages on the table and a speckled cream ceramic mug beside it, a chipped white cast-iron radiator under the window behind her, fire escapes and brick buildings outside in the dark, warm lamp light. She looks straight into the camera with a small, closed-mouth smile, as if she is about to say something, framed from the waist up with her face in the upper third of the frame. Realistic phone-camera photo, natural light, slight grain. No readable text, no signs, no logos, no brand names, no other people's faces. Vertical, 9:16.",
+  "refs": [
+    "grok/refs/anchor.jpg",
+    "grok/refs/three-quarter.jpg",
+    "grok/refs/profile.jpg"
+  ],
+  "n": 3,
+  "aspect_ratio": "9:16",
+  "resolution": "2k",
+  "quality": "medium",
+  "out": "grok/sets/candidates/kitchen-radiator.jpg"
+}

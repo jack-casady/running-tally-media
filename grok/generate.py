@@ -183,7 +183,9 @@ def make_image(client, job, s, out):
     if out.suffix.lower() not in (".jpg", ".jpeg"):
         raise JobError("an image job's out must end in .jpg")
     refs = [data_uri(repo_path(p, must_exist=True)) for p in s["refs"]]
-    common = dict(prompt=job["prompt"], model=s["model"], image_format="base64",
+    # Ask for links, not inline images: three 2K images inline pass the SDK's 20 MB reply limit
+    # (December 3, 2026: RESOURCE_EXHAUSTED, 28 MB).
+    common = dict(prompt=job["prompt"], model=s["model"], image_format="url",
                   aspect_ratio=job.get("aspect_ratio", "9:16"),
                   resolution=s["resolution"], quality=s["quality"])
     if len(refs) == 1:
@@ -201,7 +203,16 @@ def make_image(client, job, s, out):
         if not result.respect_moderation:
             continue
         path.parent.mkdir(parents=True, exist_ok=True)
-        path.write_bytes(result.image)
+        try:
+            link = result.url
+        except ValueError:
+            link = None
+        if link:
+            response = requests.get(link, timeout=180)
+            response.raise_for_status()
+            path.write_bytes(response.content)
+        else:
+            path.write_bytes(result.image)
         written.append(path)
         cost += result.cost_usd or 0.0
     reported = all(r.cost_usd is not None for r in results)

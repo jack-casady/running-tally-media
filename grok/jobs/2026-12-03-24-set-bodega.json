@@ -1,0 +1,14 @@
+{
+  "kind": "image",
+  "prompt": "Use the woman in the reference images. Keep her face exactly the same: eye shape, eyebrows, freckles, nose, lips, hairline, and messy dark-brown updo. She looks 23. Do not change her features, age, or build. Inside a small corner bodega in Astoria, Queens, standing at the counter, wearing a cream crewneck sweatshirt under an open camel wool coat, small gold hoop earrings and a cream canvas tote on her shoulder, holding an iced coffee in a plain clear cup, a big orange tabby cat with a torn ear asleep on a stack of folded newspapers on the counter beside her, the newspapers' print blurred and unreadable, shelves behind her softly out of focus with no readable labels. She looks straight into the camera with a small, closed-mouth smile, as if she is about to say something, framed from the waist up with her face in the upper third of the frame. Realistic phone-camera photo, natural light, slight grain. No readable text, no signs, no logos, no brand names, no other people's faces. Vertical, 9:16.",
+  "refs": [
+    "grok/refs/anchor.jpg",
+    "grok/refs/three-quarter.jpg",
+    "grok/refs/profile.jpg"
+  ],
+  "n": 3,
+  "aspect_ratio": "9:16",
+  "resolution": "2k",
+  "quality": "medium",
+  "out": "grok/sets/candidates/bodega.jpg"
+}
