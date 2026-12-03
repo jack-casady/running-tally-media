@@ -45,6 +45,27 @@ def timings(line, segs, start, end):
     voiced = [(max(0.0, a - start), min(length, b - start)) for a, b in segs]
     if len(sents) == len(segs):
         spoken = voiced
+    elif len(sents) > len(segs):
+        # more sentences than pauses: keep sentences together inside her pauses, choosing the grouping whose
+        # word counts best match how long each stretch of speech lasts, then spread within each stretch
+        from itertools import combinations
+        words = [len(x.split()) for x in sents]
+        total, span = sum(words), sum(b - a for a, b in voiced)
+        best = None
+        for cuts in combinations(range(1, len(sents)), len(segs) - 1):
+            bounds = (0,) + cuts + (len(sents),)
+            err = sum(abs(sum(words[bounds[g]:bounds[g + 1]]) / total - (voiced[g][1] - voiced[g][0]) / span)
+                      for g in range(len(segs)))
+            if best is None or err < best[0]:
+                best = (err, bounds)
+        bounds = best[1]
+        spoken = []
+        for g, (a, b) in enumerate(voiced):
+            grp = words[bounds[g]:bounds[g + 1]]
+            acc = 0
+            for w in grp:
+                spoken.append((a + (b - a) * acc / sum(grp), a + (b - a) * (acc + w) / sum(grp)))
+                acc += w
     else:  # spread the sentences over her speaking time by word count
         words = [len(x.split()) for x in sents]
         total = sum(words)
