@@ -9,8 +9,8 @@ What it does:
   - trims the silent lead-in and tail (starts 0.3 s before she speaks, ends 0.45 s after)
   - scales to 1080 x 1920, 30 fps, like her Reels
   - burns in her spoken line as captions in her look (DM Sans on a cream box), one sentence at a time,
-    timed to her speech, with the first caption on screen from the very first frame
-  - adds the "Running Tally · AI character" tag along the bottom
+    timed to her speech, with the first caption on screen from the very first frame; the word she is
+    saying is highlighted in her rose pink (Jack's call, December 3, 2026: captions only, no tag on the clip)
   - nudges the audio by the lip-sync offset that check_clip.py measured, when it is 40 ms or more
   - with --then, puts the finished clip in front of the slides Reel (reel.py render output) as one file
 Run check_clip.py first; pass its JSON line saved to a file with --check, or this script measures speech itself.
@@ -25,7 +25,7 @@ import sys
 from PIL import Image, ImageDraw
 
 W, H, FPS = 1080, 1920, 30
-L, R, BOT = 96, 984, 1480
+L, R = 96, 984
 
 
 def load_kit(kit):
@@ -35,63 +35,76 @@ def load_kit(kit):
 
 
 def timings(line, segs, start, end):
-    """Caption chunks as (t0, t1, text), relative to the trimmed clip."""
-    sents = [s for s in re.split(r"(?<=[.?!])\s+", line.strip()) if s]
+    """Caption chunks as dicts: t0..t1 on screen, s0..s1 when she says it, relative to the trimmed clip."""
+    sents = [x for x in re.split(r"(?<=[.?!])\s+", line.strip()) if x]
     if len(sents) < len(segs):
-        parts = [p for s in sents for p in re.split(r"(?<=,)\s+", s)]
+        parts = [p for x in sents for p in re.split(r"(?<=,)\s+", x)]
         if len(parts) == len(segs):
             sents = parts
+    length = end - start
+    voiced = [(max(0.0, a - start), min(length, b - start)) for a, b in segs]
     if len(sents) == len(segs):
-        starts = [max(0.0, s[0] - start - 0.15) for s in segs]
+        spoken = voiced
     else:  # spread the sentences over her speaking time by word count
-        words = [len(s.split()) for s in sents]
+        words = [len(x.split()) for x in sents]
         total = sum(words)
-        voiced = [(a - start, b - start) for a, b in segs]
         span = sum(b - a for a, b in voiced)
-        starts, acc = [], 0
-        for w in words:
+        marks, acc = [], 0
+        for w in words + [0]:
             target = span * acc / total
             for a, b in voiced:
-                if target <= b - a:
-                    starts.append(max(0.0, a + target - 0.15))
+                if target <= b - a + 1e-6:
+                    marks.append(a + target)
                     break
                 target -= b - a
             acc += w
-    starts[0] = 0.0  # first caption is on screen from the first frame
-    length = end - start
-    return [(starts[i], starts[i + 1] if i + 1 < len(sents) else length, s) for i, s in enumerate(sents)]
+        spoken = [(marks[i], marks[i + 1]) for i in range(len(sents))]
+    out = []
+    for i, x in enumerate(sents):
+        t0 = 0.0 if i == 0 else max(0.0, spoken[i][0] - 0.15)  # first caption is on screen from the first frame
+        t1 = max(0.0, spoken[i + 1][0] - 0.15) if i + 1 < len(sents) else length
+        out.append(dict(t0=t0, t1=t1, text=x, s0=spoken[i][0], s1=spoken[i][1]))
+    return out
 
 
-def caption_layer(C, s):
-    im = Image.new("RGBA", (W, H), (0, 0, 0, 0))
-    d = ImageDraw.Draw(im)
+def word_times(words, s0, s1):
+    """When each word starts, spread over the time she says the sentence, weighted by word length."""
+    weights = [len(re.sub(r"[^\w]", "", w)) + 2 for w in words]
+    total = sum(weights)
+    times, acc = [], 0
+    for wt in weights:
+        times.append(s0 + (s1 - s0) * acc / total)
+        acc += wt
+    return times
+
+
+def caption(C, chunk):
+    """A cream caption box plus one highlight layer per word (her rose pink behind the word being said)."""
     f = C.dm(54, 600)
-    lines = C.wrap(d, s, f, R - L - 80)
-    lh, y0 = 70, 1190 - (len(lines) - 2) * 70 if len(lines) > 2 else 1190
+    base = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+    d = ImageDraw.Draw(base)
+    lines = C.wrap(d, chunk["text"], f, R - L - 80)
+    lh = 72
+    y0 = 1190 - max(0, len(lines) - 2) * lh
+    words, highlights = [], []
+    space = d.textlength(" ", font=f)
     for i, ln in enumerate(lines):
         tw = d.textlength(ln, font=f)
         x, y = (W - tw) / 2, y0 + i * lh
-        d.rounded_rectangle([x - 26, y - 10, x + tw + 26, y + lh - 6], radius=14, fill=C.CREAM + (238,))
+        d.rounded_rectangle([x - 26, y - 10, x + tw + 26, y + lh - 8], radius=14, fill=C.CREAM + (240,))
         d.text((x, y), ln, font=f, fill=C.INK)
-    return im
-
-
-def tag_layer(C):
-    im = Image.new("RGBA", (W, H), (0, 0, 0, 0))
-    shade = Image.new("L", (1, 380))
-    for i in range(380):
-        shade.putpixel((0, i), int(150 * (i / 379) ** 1.4))
-    band = Image.new("RGBA", (W, 380), (20, 22, 30, 255))
-    band.putalpha(shade.resize((W, 380)))
-    im.alpha_composite(band, (0, H - 380))
-    d = ImageDraw.Draw(im)
-    d.line([(L, BOT), (R, BOT)], fill=(250, 247, 238, 140), width=2)
-    d.text((L, BOT + 24), "Running Tally · AI character", font=C.dm(26), fill=C.CREAM)
-    f = C.fr(30, 600, italic=True)
-    tw = d.textlength("Running Tally", font=f)
-    d.text((R - tw, BOT + 20), "Running Tally", font=f, fill=C.CREAM)
-    C.gate(im, R - tw - 40, BOT + 27, 25, color=C.CREAM)
-    return im
+        for w in ln.split(" "):
+            ww = d.textlength(w, font=f)
+            hl = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+            hd = ImageDraw.Draw(hl)
+            hd.rounded_rectangle([x - 8, y - 4, x + ww + 8, y + lh - 14], radius=10, fill=C.ROSE + (255,))
+            hd.text((x, y), w, font=f, fill=C.CREAM)
+            words.append(w)
+            highlights.append(hl)
+            x += ww + space
+    times = word_times(words, chunk["s0"], chunk["s1"])
+    spans = [(times[k], times[k + 1] if k + 1 < len(times) else chunk["s1"], highlights[k]) for k in range(len(words))]
+    return base, spans
 
 
 def main():
@@ -118,8 +131,10 @@ def main():
     start = max(0.0, segs[0][0] - 0.3)
     end = min(dur, segs[-1][1] + 0.45, start + 9.0)
     length = end - start
-    caps = [(t0, t1, caption_layer(C, s)) for t0, t1, s in timings(a.line, segs, start, end)]
-    tag = tag_layer(C)
+    caps = []
+    for chunk in timings(a.line, segs, start, end):
+        base, spans = caption(C, chunk)
+        caps.append((chunk["t0"], chunk["t1"], base, spans))
     shift = lag / 1000 if abs(lag) >= 40 else 0.0   # voice after the mouth: start the audio a little later in the source
 
     hook = a.out if not a.then else os.path.splitext(a.out)[0] + "-hook.mp4"
@@ -138,10 +153,12 @@ def main():
             break
         t = n / FPS
         im = Image.frombytes("RGB", (W, H), buf).convert("RGBA")
-        im.alpha_composite(tag)
-        for t0, t1, layer in caps:
+        for t0, t1, base, spans in caps:
             if t0 <= t < t1:
-                im.alpha_composite(layer)
+                im.alpha_composite(base)
+                for w0, w1, hl in spans:
+                    if w0 <= t < w1:
+                        im.alpha_composite(hl)
         enc.stdin.write(im.convert("RGB").tobytes())
         n += 1
     enc.stdin.close()
