@@ -1,0 +1,10 @@
+{
+  "kind": "video",
+  "start_image": "grok/refs/bank/couch-notebook-1.jpg",
+  "start_crop": "9:16",
+  "focus_x": 0.46,
+  "duration": 8,
+  "prompt": "Animate this photo. Keep her face, hair, outfit, and the setting exactly as they are. She stops writing, looks up from the notebook to the camera, and gives a small, dry smile. She says, in a warm, dry, slightly amused voice, mid-20s, American, unhurried: \"Cyber Monday on my card? It charges twenty-four percent. Here's what that actually costs me.\" Natural handheld phone-camera feel with a very slow push in. Quiet room tone and a faint radiator hiss only. No music. No on-screen text, captions, subtitles, or logos.",
+  "resolution": "720p",
+  "out": "grok/tests/2026-12-03-hook-720p.mp4"
+}

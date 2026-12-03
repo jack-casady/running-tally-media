@@ -56,7 +56,7 @@ Saves `still-1.jpg`, `still-2.jpg`, `still-3.jpg`. Keep one only if her eyes, br
 }
 ```
 
-A clip with a `start_image` takes that photo's shape, so use a 9:16 still for Reels. Other fields: `refs`, `audio` (false for silent), `model`, `quality`; see the top of `generate.py`.
+A clip with a `start_image` takes that photo's shape. Her photos are 2:3, so add `"start_crop": "9:16"` (and `"focus_x"` to slide the crop) for Reels. For the same voice in every clip, add `"voice"` with an xAI preset id and say `<AUDIO_0>` in the prompt; that caps the clip at 720p. Other fields: `refs`, `audio` (false for silent), `model`, `quality`; see the top of `generate.py`. Her photos and start frames are in `grok/refs/`.
 
 ## Rules for every job
 

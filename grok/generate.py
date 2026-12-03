@@ -19,6 +19,10 @@ Job fields (see grok/README.md for examples):
   resolution    video: "480p", "720p" (default) or "1080p"; images: "1k" or "2k" (default)
   quality       images only: "low" (default) or "medium"
   audio         video only: true (default) for her voice and room sound, false for silent
+  voice         video only: an xAI preset voice id (e.g. "ara") so she sounds the same in
+                every clip; refer to it in the prompt as <AUDIO_0>. 720p at most.
+  start_crop    video only: crop the start_image to this shape first, e.g. "9:16"
+  focus_x       where to centre that crop across the photo, 0 to 1 (default 0.5)
   model         optional override of the default model
 """
 
@@ -82,10 +86,28 @@ def repo_path(value, *, must_exist):
     return path
 
 
-def data_uri(path, max_side=2048):
-    """Send a photo inline as a JPEG data URI, scaled down if it is very large."""
+def crop_to(img, shape, focus_x=0.5, focus_y=0.5):
+    """Crop an image to an aspect ratio such as "9:16", keeping the focus point in frame."""
+    try:
+        a, b = (float(x) for x in shape.split(":"))
+    except ValueError:
+        raise JobError(f"start_crop must look like 9:16, not {shape!r}")
+    w, h = img.size
+    if w / h > a / b:
+        new_w = round(h * a / b)
+        x0 = min(max(round(focus_x * w - new_w / 2), 0), w - new_w)
+        return img.crop((x0, 0, x0 + new_w, h))
+    new_h = round(w * b / a)
+    y0 = min(max(round(focus_y * h - new_h / 2), 0), h - new_h)
+    return img.crop((0, y0, w, y0 + new_h))
+
+
+def data_uri(path, max_side=2048, crop=None, focus_x=0.5):
+    """Send a photo inline as a JPEG data URI, cropped if asked and scaled down if very large."""
     with Image.open(path) as img:
         img = img.convert("RGB")
+        if crop:
+            img = crop_to(img, crop, focus_x=float(focus_x))
         img.thumbnail((max_side, max_side))
         buf = io.BytesIO()
         img.save(buf, format="JPEG", quality=90)
@@ -136,6 +158,11 @@ def settings(job):
     if not 1 <= duration <= 15:
         raise JobError("duration must be 1 to 15 seconds")
     resolution = job.get("resolution", "720p")
+    if job.get("voice"):
+        if model != "grok-imagine-video-1.5":
+            raise JobError("a preset voice needs grok-imagine-video-1.5")
+        if resolution == "1080p":
+            raise JobError("a preset voice works up to 720p")
     price = VIDEO_PER_SECOND.get(model, {}).get(resolution)
     if price is None:
         raise JobError(f"no price on file for {model} at {resolution}")
@@ -183,11 +210,14 @@ def make_video(client, job, s, out):
                 resolution=s["resolution"], generate_audio=bool(job.get("audio", True)),
                 timeout=dt.timedelta(minutes=20))
     if job.get("start_image"):
-        args["image_url"] = data_uri(repo_path(job["start_image"], must_exist=True))
+        args["image_url"] = data_uri(repo_path(job["start_image"], must_exist=True),
+                                     crop=job.get("start_crop"), focus_x=job.get("focus_x", 0.5))
     else:
         args["aspect_ratio"] = job.get("aspect_ratio", "9:16")
     if s["refs"]:
         args["reference_image_urls"] = [data_uri(repo_path(p, must_exist=True)) for p in s["refs"]]
+    if job.get("voice"):
+        args["reference_audios"] = [{"voice_id": str(job["voice"])}]
     result = client.video.generate(**args)
     if not result.respect_moderation:
         raise JobError("xAI's moderation held back this video")
