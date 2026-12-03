@@ -1,0 +1,10 @@
+{
+  "kind": "video",
+  "prompt": "Animate this photo. Keep her face, hair, outfit, and the setting exactly as they are. She looks up from her notebook to the camera with a sheepish, dry smile, pen still in hand. She says, in the voice <AUDIO_0>, warm, dry and unhurried: \"I made a two-hundred-fifty-dollar gift budget. I was very proud of it. Tuesday, I'll show you what I actually spent. Spoiler: it's not two-fifty.\" Natural handheld phone-camera feel, like a video she filmed herself on her couch, with a very slow push in. Quiet apartment room tone and a faint radiator hiss only. No music. No on-screen text, captions, subtitles, or logos.",
+  "start_image": "grok/refs/bank/couch-notebook-1.jpg",
+  "start_crop": "9:16",
+  "focus_x": 0.45,
+  "duration": 10,
+  "resolution": "720p",
+  "out": "grok/clips/2026-12-06-teaser-gift-budget.mp4"
+}
