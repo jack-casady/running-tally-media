@@ -12,3 +12,4 @@ finished_at,job,kind,model,outputs,cost_usd,cost_source
 2026-12-03T13:15:09+00:00,2026-12-03-23-set-agency-desk,image,grok-imagine-image-2.0,grok/sets/candidates/agency-desk-1.jpg grok/sets/candidates/agency-desk-2.jpg grok/sets/candidates/agency-desk-3.jpg,0.8100,xai
 2026-12-03T13:15:57+00:00,2026-12-03-24-set-bodega,image,grok-imagine-image-2.0,grok/sets/candidates/bodega-1.jpg grok/sets/candidates/bodega-2.jpg grok/sets/candidates/bodega-3.jpg,0.8100,xai
 2026-12-03T13:16:50+00:00,2026-12-03-25-set-ditmars-happy-hour,image,grok-imagine-image-2.0,grok/sets/candidates/ditmars-happy-hour-1.jpg grok/sets/candidates/ditmars-happy-hour-2.jpg grok/sets/candidates/ditmars-happy-hour-3.jpg,0.8100,xai
+2026-12-03T13:42:37+00:00,2026-12-03-26-pinned-intro,video,grok-imagine-video-1.5,grok/clips/2026-12-03-pinned-intro.mp4,1.6900,xai
