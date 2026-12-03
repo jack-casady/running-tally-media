@@ -19,8 +19,9 @@ Job fields (see grok/README.md for examples):
   resolution    video: "480p", "720p" (default) or "1080p"; images: "1k" or "2k" (default)
   quality       images only: "low" (default) or "medium"
   audio         video only: true (default) for her voice and room sound, false for silent
-  voice         video only: an xAI preset voice id (e.g. "ara") so she sounds the same in
-                every clip; refer to it in the prompt as <AUDIO_0>. 720p at most.
+  voice         video only: her xAI preset voice. Defaults to Ara (GROK_VOICE) on every clip
+                with audio, so she always sounds the same; "none" turns it off. Refer to it in
+                the prompt as <AUDIO_0> (added if missing). 720p at most.
   start_crop    video only: crop the start_image to this shape first, e.g. "9:16"
   focus_x       where to centre that crop across the photo, 0 to 1 (default 0.5)
   model         optional override of the default model
@@ -46,6 +47,7 @@ DONE = GROK / "done"
 FAILED = GROK / "failed"
 SPEND_LOG = GROK / "spend.csv"
 BUDGET_USD = float(os.environ.get("GROK_BUDGET_USD", "40"))
+TALLY_VOICE = os.environ.get("GROK_VOICE", "ara")  # Jack picked Ara on Dec 3, 2026
 
 DEFAULT_MODEL = {"image": "grok-imagine-image-2.0", "video": "grok-imagine-video-1.5"}
 
@@ -158,18 +160,23 @@ def settings(job):
     if not 1 <= duration <= 15:
         raise JobError("duration must be 1 to 15 seconds")
     resolution = job.get("resolution", "720p")
-    if job.get("voice"):
+    # Her voice: every talking clip uses the same preset unless the job says "voice": "none".
+    voice = job.get("voice", TALLY_VOICE if job.get("audio", True) else None)
+    if not voice or str(voice).lower() == "none":
+        voice = None
+    if voice:
         if model != "grok-imagine-video-1.5":
-            raise JobError("a preset voice needs grok-imagine-video-1.5")
+            raise JobError(f"her voice ({voice}) needs grok-imagine-video-1.5; "
+                           'use that model or set "voice": "none" for a silent or voiceless clip')
         if resolution == "1080p":
-            raise JobError("a preset voice works up to 720p")
+            raise JobError(f"her voice ({voice}) works up to 720p; use 720p")
     price = VIDEO_PER_SECOND.get(model, {}).get(resolution)
     if price is None:
         raise JobError(f"no price on file for {model} at {resolution}")
     inputs = len(refs) + (1 if job.get("start_image") else 0)
     estimate = duration * price + INPUT_IMAGE_EACH * inputs
     return dict(kind=kind, model=model, refs=refs, resolution=resolution,
-                duration=duration, estimate=estimate)
+                duration=duration, estimate=estimate, voice=voice)
 
 
 def make_image(client, job, s, out):
@@ -216,8 +223,10 @@ def make_video(client, job, s, out):
         args["aspect_ratio"] = job.get("aspect_ratio", "9:16")
     if s["refs"]:
         args["reference_image_urls"] = [data_uri(repo_path(p, must_exist=True)) for p in s["refs"]]
-    if job.get("voice"):
-        args["reference_audios"] = [{"voice_id": str(job["voice"])}]
+    if s["voice"]:
+        args["reference_audios"] = [{"voice_id": str(s["voice"])}]
+        if "<AUDIO_0>" not in args["prompt"]:
+            args["prompt"] += " She speaks in the voice <AUDIO_0>."
     result = client.video.generate(**args)
     if not result.respect_moderation:
         raise JobError("xAI's moderation held back this video")

@@ -48,7 +48,7 @@ Saves `still-1.jpg`, `still-2.jpg`, `still-3.jpg`. Keep one only if her eyes, br
 ```json
 {
   "kind": "video",
-  "prompt": "Animate this photo. Keep her face, hair, outfit, and the setting exactly as they are. [ACTION]. She says, in a warm, dry, slightly amused voice, mid-20s, American, unhurried: \"[LINE]\" Natural handheld phone-camera feel with a very slow push in. Quiet room tone only. No music. No on-screen text, captions, subtitles, or logos.",
+  "prompt": "Animate this photo. Keep her face, hair, outfit, and the setting exactly as they are. [ACTION]. She says, in the voice <AUDIO_0>, warm, dry and unhurried: \"[LINE]\" Natural handheld phone-camera feel with a very slow push in. Quiet room tone only. No music. No on-screen text, captions, subtitles, or logos.",
   "start_image": "news/2026-12-09/grok/still-2.jpg",
   "duration": 8,
   "resolution": "720p",
@@ -56,11 +56,11 @@ Saves `still-1.jpg`, `still-2.jpg`, `still-3.jpg`. Keep one only if her eyes, br
 }
 ```
 
-A clip with a `start_image` takes that photo's shape. Her photos are 2:3, so add `"start_crop": "9:16"` (and `"focus_x"` to slide the crop) for Reels. For the same voice in every clip, add `"voice"` with an xAI preset id and say `<AUDIO_0>` in the prompt; that caps the clip at 720p. Other fields: `refs`, `audio` (false for silent), `model`, `quality`; see the top of `generate.py`. Her photos and start frames are in `grok/refs/`.
+A clip with a `start_image` takes that photo's shape. Her photos are 2:3, so add `"start_crop": "9:16"` (and `"focus_x"` to slide the crop) for Reels. Every clip with audio uses her voice, the xAI preset **Ara** (Jack picked it on December 3, 2026), so she sounds the same every time. Say `<AUDIO_0>` in the prompt where she speaks; the script adds it if missing. Her voice caps clips at 720p. Set `"voice": "none"` only for a clip with no speech. Other fields: `refs`, `audio` (false for silent), `model`, `quality`; see the top of `generate.py`. Her photos and start frames are in `grok/refs/`.
 
 ## Rules for every job
 
-- Keep the voice description word for word, so her voice stays the same between clips.
+- Never change her voice. It is Ara, set once in the workflow (`GROK_VOICE`); don't describe a different voice in a prompt.
 - Spell numbers out in the spoken line ("nine hundred thirty dollars"); AI voices stumble on digits.
 - No readable text, no other people's faces, no bank screens, statements or receipts. Numbers go on the math slides afterward.
 - Clip Reels carry the Lore & Ledger AI tag on every frame and Instagram's AI label when posted.

@@ -38,6 +38,7 @@ jobs:
         env:
           XAI_API_KEY: ${{ secrets.XAI_API_KEY }}
           GROK_BUDGET_USD: "40"
+          GROK_VOICE: "ara"   # Tally's voice, picked by Jack on Dec 3, 2026
         run: python grok/generate.py
 
       - name: Save results to main
