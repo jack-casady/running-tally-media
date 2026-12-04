@@ -4,5 +4,11 @@
   "start_image": "grok/refs/sets/kitchen-radiator.jpg",
   "duration": 10,
   "resolution": "720p",
-  "out": "grok/clips/2027-01-28-teaser-raise-rule.mp4"
+  "out": "grok/clips/2027-01-28-teaser-raise-rule.mp4",
+  "outputs": [
+    "grok/clips/2027-01-28-teaser-raise-rule.mp4"
+  ],
+  "cost_usd": 1.41,
+  "model": "grok-imagine-video-1.5",
+  "finished_at": "2026-12-04T15:59:51+00:00"
 }

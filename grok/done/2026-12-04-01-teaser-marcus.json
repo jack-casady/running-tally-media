@@ -4,5 +4,11 @@
   "start_image": "grok/refs/sets/agency-desk.jpg",
   "duration": 10,
   "resolution": "720p",
-  "out": "grok/clips/2027-01-24-teaser-marcus.mp4"
+  "out": "grok/clips/2027-01-24-teaser-marcus.mp4",
+  "outputs": [
+    "grok/clips/2027-01-24-teaser-marcus.mp4"
+  ],
+  "cost_usd": 1.41,
+  "model": "grok-imagine-video-1.5",
+  "finished_at": "2026-12-04T15:58:44+00:00"
 }

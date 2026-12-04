@@ -20,3 +20,5 @@ finished_at,job,kind,model,outputs,cost_usd,cost_source
 2026-12-03T14:10:54+00:00,2026-12-03-31-intro-story-5-bar,video,grok-imagine-video-1.5,grok/clips/2026-12-03-intro-story-5-bar.mp4,1.2700,xai
 2026-12-03T14:14:21+00:00,2026-12-03-32-intro-story-5-bar-take2,video,grok-imagine-video-1.5,grok/clips/2026-12-03-intro-story-5-bar-take2.mp4,1.2700,xai
 2026-12-03T14:33:33+00:00,2026-12-03-33-teaser-gift-budget,video,grok-imagine-video-1.5,grok/clips/2026-12-06-teaser-gift-budget.mp4,1.4100,xai
+2026-12-04T15:58:44+00:00,2026-12-04-01-teaser-marcus,video,grok-imagine-video-1.5,grok/clips/2027-01-24-teaser-marcus.mp4,1.4100,xai
+2026-12-04T15:59:51+00:00,2026-12-04-02-teaser-raise-rule,video,grok-imagine-video-1.5,grok/clips/2027-01-28-teaser-raise-rule.mp4,1.4100,xai
