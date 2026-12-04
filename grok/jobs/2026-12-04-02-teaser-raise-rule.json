@@ -1,0 +1,8 @@
+{
+  "kind": "video",
+  "prompt": "Animate this photo. Keep her face, hair, outfit, and the setting exactly as they are. She looks up from her notebook at the kitchen table with a small, knowing smile, pen still in hand. She says, in the voice <AUDIO_0>, warm, dry and unhurried: \"I don't have a raise yet. But I already know what half of it is doing. Friday, I'll show you the math.\" Natural handheld phone-camera feel, like a video she filmed herself at home in the evening, with a very slow push in. Quiet apartment room tone and a faint radiator hiss only. No music. No on-screen text, captions, subtitles, or logos.",
+  "start_image": "grok/refs/sets/kitchen-radiator.jpg",
+  "duration": 10,
+  "resolution": "720p",
+  "out": "grok/clips/2027-01-28-teaser-raise-rule.mp4"
+}

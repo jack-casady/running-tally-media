@@ -1,0 +1,8 @@
+{
+  "kind": "video",
+  "prompt": "Animate this photo. Keep her face, hair, outfit, and the setting exactly as they are. She turns from her laptop to the camera with a wry, slightly disbelieving smile, tapping her pen once on her notebook. She says, in the voice <AUDIO_0>, warm, dry and unhurried: \"My friend makes a hundred forty thousand a year. He paid his rent six days late. Tuesday, I'm doing his math.\" Natural handheld phone-camera feel, like a video she filmed herself at her desk after hours, with a very slow push in. Quiet empty-office room tone only. No music. No on-screen text, captions, subtitles, or logos.",
+  "start_image": "grok/refs/sets/agency-desk.jpg",
+  "duration": 10,
+  "resolution": "720p",
+  "out": "grok/clips/2027-01-24-teaser-marcus.mp4"
+}
