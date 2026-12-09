@@ -22,3 +22,4 @@ finished_at,job,kind,model,outputs,cost_usd,cost_source
 2026-12-03T14:33:33+00:00,2026-12-03-33-teaser-gift-budget,video,grok-imagine-video-1.5,grok/clips/2026-12-06-teaser-gift-budget.mp4,1.4100,xai
 2026-12-04T15:58:44+00:00,2026-12-04-01-teaser-marcus,video,grok-imagine-video-1.5,grok/clips/2027-01-24-teaser-marcus.mp4,1.4100,xai
 2026-12-04T15:59:51+00:00,2026-12-04-02-teaser-raise-rule,video,grok-imagine-video-1.5,grok/clips/2027-01-28-teaser-raise-rule.mp4,1.4100,xai
+2026-12-09T21:23:04+00:00,2026-12-09-01-hook,video,grok-imagine-video-1.5,news/2026-12-09/grok-hook.mp4,0.9900,xai
