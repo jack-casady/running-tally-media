@@ -1,0 +1,9 @@
+{
+  "kind": "video",
+  "prompt": "Animate this photo. Keep her face, hair, outfit, and the setting exactly as they are. She turns from her laptop to the camera, raises her eyebrows slightly and gives a small, dry half-smile. She says, in the voice <AUDIO_0>, warm, dry and unhurried: \"The Fed raised rates today. My credit card charges twenty-four percent. Here's what that costs me.\" Natural handheld phone-camera feel, like a video she filmed herself at her desk after hours, with a very slow push in. Quiet empty-office room tone only. No music. No on-screen text, captions, subtitles, or logos.",
+  "start_image": "grok/refs/sets/agency-desk.jpg",
+  "start_crop": "9:16",
+  "duration": 7,
+  "resolution": "720p",
+  "out": "news/2026-12-09/grok-hook.mp4"
+}
