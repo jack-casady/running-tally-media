@@ -1,0 +1,9 @@
+{
+  "kind": "video",
+  "prompt": "Animate this photo. Keep her face, hair, outfit, and the setting exactly as they are. She sets her beer down on the bar, looks into the camera and gives a small shrug with a dry half-smile. She says, in the voice <AUDIO_0>, warm, dry and unhurried: \"Stocks fell three point two percent this week. One headline actually touches your paycheck.\" Natural handheld phone-camera feel, like a video she filmed herself at the bar on a Friday night, with a very slow push in. The people behind her stay blurred and out of focus. Low bar room tone only. No music. No on-screen text, captions, subtitles, or logos.",
+  "start_image": "grok/refs/sets/ditmars-happy-hour.jpg",
+  "start_crop": "9:16",
+  "duration": 7,
+  "resolution": "720p",
+  "out": "news/2026-12-12/grok-hook.mp4"
+}
