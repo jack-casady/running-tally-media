@@ -5,5 +5,11 @@
   "start_crop": "9:16",
   "duration": 7,
   "resolution": "720p",
-  "out": "news/2026-12-12/grok-hook.mp4"
+  "out": "news/2026-12-12/grok-hook.mp4",
+  "outputs": [
+    "news/2026-12-12/grok-hook.mp4"
+  ],
+  "cost_usd": 0.99,
+  "model": "grok-imagine-video-1.5",
+  "finished_at": "2026-12-12T12:43:22+00:00"
 }
