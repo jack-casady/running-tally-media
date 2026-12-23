@@ -1,0 +1,9 @@
+{
+  "kind": "video",
+  "prompt": "Animate this photo. Keep her face, hair, outfit, and the setting exactly as they are. She sets her iced coffee down on the counter, looks into the camera and raises one eyebrow with a small, dry half-smile. She says, in the voice <AUDIO_0>, warm, dry and unhurried: \"Prices are up three point eight percent. Here's the raise I'd need just to stand still.\" Natural handheld phone-camera feel, like a video she filmed herself at the bodega counter, with a very slow push in. The cat stays asleep on the newspapers. Quiet shop room tone only. No music. No on-screen text, captions, subtitles, or logos.",
+  "start_image": "grok/refs/sets/bodega.jpg",
+  "start_crop": "9:16",
+  "duration": 7,
+  "resolution": "720p",
+  "out": "news/2026-12-23/grok-hook.mp4"
+}
