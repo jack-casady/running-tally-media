@@ -6,5 +6,11 @@
   ],
   "n": 1,
   "aspect_ratio": "3:4",
-  "out": "richard/refs/explore/scene-1-friday-booth.jpg"
+  "out": "richard/refs/explore/scene-1-friday-booth.jpg",
+  "outputs": [
+    "richard/refs/explore/scene-1-friday-booth.jpg"
+  ],
+  "cost_usd": 0.07,
+  "model": "grok-imagine-image-2.0",
+  "finished_at": "2026-12-24T00:20:29+00:00"
 }

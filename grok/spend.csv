@@ -26,3 +26,8 @@ finished_at,job,kind,model,outputs,cost_usd,cost_source
 2026-12-12T12:43:22+00:00,2026-12-12-01-hook,video,grok-imagine-video-1.5,news/2026-12-12/grok-hook.mp4,0.9900,xai
 2026-12-23T21:29:04+00:00,2026-12-23-01-hook,video,grok-imagine-video-1.5,news/2026-12-23/grok-hook.mp4,0.9900,xai
 2026-12-24T00:14:28+00:00,2026-12-23-50-richard-portraits,image,grok-imagine-image-2.0,richard/refs/explore/portrait-1.jpg richard/refs/explore/portrait-2.jpg richard/refs/explore/portrait-3.jpg richard/refs/explore/portrait-4.jpg,0.9600,xai
+2026-12-24T00:20:29+00:00,2026-12-23-60-richard-1-friday-booth,image,grok-imagine-image-2.0,richard/refs/explore/scene-1-friday-booth.jpg,0.0700,xai
+2026-12-24T00:20:41+00:00,2026-12-23-61-richard-2-kitchen-table,image,grok-imagine-image-2.0,richard/refs/explore/scene-2-kitchen-table.jpg,0.0700,xai
+2026-12-24T00:20:53+00:00,2026-12-23-62-richard-3-spice-rack,image,grok-imagine-image-2.0,richard/refs/explore/scene-3-spice-rack.jpg,0.0700,xai
+2026-12-24T00:21:03+00:00,2026-12-23-63-richard-4-garage,image,grok-imagine-image-2.0,richard/refs/explore/scene-4-garage.jpg,0.0700,xai
+2026-12-24T00:21:15+00:00,2026-12-23-64-richard-5-towpath,image,grok-imagine-image-2.0,richard/refs/explore/scene-5-towpath.jpg,0.0700,xai
