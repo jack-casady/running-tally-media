@@ -1,0 +1,10 @@
+{
+  "kind": "image",
+  "n": 1,
+  "aspect_ratio": "3:4",
+  "refs": [
+    "richard/refs/explore/face2-E.jpg"
+  ],
+  "out": "richard/refs/explore/face2-E-clean.jpg",
+  "prompt": "Keep this exact man, face, hair, glasses, shirt and kitchen unchanged. Remove only the small red nicks on his cheek. Close his mouth into a small, slightly crooked half smile. Glasses sit level. Keep all the real skin texture, age spots, bags under the eyes, jowls and thin hair. Do not make him younger, smoother, slimmer or more handsome. Unretouched phone snapshot, flat window light. No text."
+}
