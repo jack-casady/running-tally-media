@@ -134,3 +134,5 @@ finished_at,job,kind,model,outputs,cost_usd,cost_source
 2026-12-24T10:43:06+00:00,2026-12-24-g-lux-soft-richard-voice-test,speech,grok-tts,richard/clips/voices/lux-soft.mp3 richard/clips/voices/lux-soft.json,0.0125,estimate
 2026-12-24T10:43:08+00:00,2026-12-24-g-naksh-richard-voice-test,speech,grok-tts,richard/clips/voices/naksh.mp3 richard/clips/voices/naksh.json,0.0123,estimate
 2026-12-24T10:43:11+00:00,2026-12-24-g-zagan-richard-voice-test,speech,grok-tts,richard/clips/voices/zagan.mp3 richard/clips/voices/zagan.json,0.0123,estimate
+2026-12-24T11:23:13+00:00,2026-12-24-r-xmas-letter,image,grok-imagine-image-2.0,richard/christmas/richard_christmas_letter_v1-1.jpg richard/christmas/richard_christmas_letter_v1-2.jpg,0.3600,xai
+2026-12-24T11:23:53+00:00,2026-12-24-r-xmas-note,image,grok-imagine-image-2.0,richard/christmas/richard_christmas_note_v1-1.jpg richard/christmas/richard_christmas_note_v1-2.jpg,0.3600,xai
