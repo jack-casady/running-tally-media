@@ -1,0 +1,18 @@
+{
+  "kind": "image",
+  "model": "grok-imagine-image-2.0",
+  "quality": "medium",
+  "resolution": "2k",
+  "n": 1,
+  "aspect_ratio": "3:4",
+  "refs": [
+    "richard/refs/explore/real2-towpath-med.jpg"
+  ],
+  "out": "richard/refs/explore/real3-towpath-1.jpg",
+  "prompt": "Keep this photograph exactly as it is: same man, same face, same expression, same pose, same framing, same soft film look, same grain and gentle contrast. Change only this: the dog's left ear stands straight up and the other ear is folded over. His trousers are clean dark olive cord, with only a little mud on the boots.",
+  "outputs": [
+    "richard/refs/explore/real3-towpath-1.jpg"
+  ],
+  "cost_usd": 0.09,
+  "finished_at": "2026-12-24T01:47:50+00:00"
+}

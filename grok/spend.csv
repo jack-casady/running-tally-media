@@ -82,3 +82,8 @@ finished_at,job,kind,model,outputs,cost_usd,cost_source
 2026-12-24T01:44:36+00:00,2026-12-23-s05-richard-real2-spice-rack-qual,image,grok-imagine-image-quality,richard/refs/explore/real2-spice-rack-qual.jpg,0.0800,xai
 2026-12-24T01:44:49+00:00,2026-12-23-s06-richard-real2-garage-med,image,grok-imagine-image-2.0,richard/refs/explore/real2-garage-med.jpg,0.1000,xai
 2026-12-24T01:45:17+00:00,2026-12-23-s07-richard-real2-garage-qual,image,grok-imagine-image-quality,richard/refs/explore/real2-garage-qual.jpg,0.0800,xai
+2026-12-24T01:46:55+00:00,2026-12-23-t00-richard-real3-friday-booth-1,image,grok-imagine-image-2.0,richard/refs/explore/real3-friday-booth-1.jpg,0.0900,xai
+2026-12-24T01:47:24+00:00,2026-12-23-t01-richard-real3-friday-booth-2,image,grok-imagine-image-2.0,richard/refs/explore/real3-friday-booth-2.jpg,0.0900,xai
+2026-12-24T01:47:50+00:00,2026-12-23-t02-richard-real3-towpath-1,image,grok-imagine-image-2.0,richard/refs/explore/real3-towpath-1.jpg,0.0900,xai
+2026-12-24T01:48:19+00:00,2026-12-23-t03-richard-real3-towpath-2,image,grok-imagine-image-2.0,richard/refs/explore/real3-towpath-2.jpg,0.0900,xai
+2026-12-24T01:48:42+00:00,2026-12-23-t04-richard-real3-garage-1,image,grok-imagine-image-2.0,richard/refs/explore/real3-garage-1.jpg,0.0900,xai

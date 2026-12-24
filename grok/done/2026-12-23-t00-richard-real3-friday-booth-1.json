@@ -1,0 +1,18 @@
+{
+  "kind": "image",
+  "model": "grok-imagine-image-2.0",
+  "quality": "medium",
+  "resolution": "2k",
+  "n": 1,
+  "aspect_ratio": "3:4",
+  "refs": [
+    "richard/refs/explore/real2-friday-booth-med.jpg"
+  ],
+  "out": "richard/refs/explore/real3-friday-booth-1.jpg",
+  "prompt": "Keep this photograph exactly as it is: same man, same face, same expression, same pose, same framing, same soft film look, same grain and gentle contrast. Change only this: outside the windows it is still night, deep blue-black before dawn with light snow and one distant warm street lamp, so the diner is lit only by its own warm lamps. The booth behind him is empty, with no other people in the background. The man in the tan work coat at left has short gray hair and is in his late sixties; the woman at right has shoulder-length hair with some gray. Remove the small tag on the wall lamp and make the framed picture on the wall blurred and plain.",
+  "outputs": [
+    "richard/refs/explore/real3-friday-booth-1.jpg"
+  ],
+  "cost_usd": 0.09,
+  "finished_at": "2026-12-24T01:46:55+00:00"
+}
