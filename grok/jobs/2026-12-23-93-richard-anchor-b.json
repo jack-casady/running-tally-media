@@ -1,0 +1,10 @@
+{
+  "kind": "image",
+  "n": 1,
+  "aspect_ratio": "3:4",
+  "refs": [
+    "richard/refs/explore/face2-E-clean.jpg"
+  ],
+  "out": "richard/refs/explore/anchor-b.jpg",
+  "prompt": "Keep this exact man: same bone structure, same thin gray hair receding at the temples, same heavy brows, crooked nose, large ears, jowls, age spots, bags under the eyes, same round tortoiseshell glasses, same light blue oxford shirt. He is an ordinary 65-year-old, not a model. Do not make him younger, smoother, slimmer or more handsome. Change only his bearing: calm, settled and sure of himself, about to tell you something useful. Head upright, chin level, shoulders square to the camera, relaxed forehead, clear steady gaze straight into the lens, an easy closed-mouth smile a little higher on one side. Glasses level. Frame him chest-up with more room around his head. Unretouched snapshot, flat neutral window light, real skin texture. No text."
+}
