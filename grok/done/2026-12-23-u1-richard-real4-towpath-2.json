@@ -1,0 +1,18 @@
+{
+  "kind": "image",
+  "model": "grok-imagine-image-2.0",
+  "quality": "medium",
+  "resolution": "2k",
+  "n": 1,
+  "aspect_ratio": "3:4",
+  "refs": [
+    "richard/refs/explore/real3-towpath-1.jpg"
+  ],
+  "out": "richard/refs/explore/real4-towpath-2.jpg",
+  "prompt": "Keep this photograph exactly as it is, including the man, his clothes, the framing, the soft film look and grain. Change only the dog's ears: the ear on the left side of the picture stands straight up, and the ear on the right side of the picture flops forward, folded in half with its tip hanging down over the side of his head, like a mixed-breed mutt with one lazy ear.",
+  "outputs": [
+    "richard/refs/explore/real4-towpath-2.jpg"
+  ],
+  "cost_usd": 0.09,
+  "finished_at": "2026-12-24T01:50:47+00:00"
+}
