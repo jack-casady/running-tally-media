@@ -1,0 +1,10 @@
+{
+  "kind": "image",
+  "prompt": "Use the man in the reference image. Keep his face exactly the same: heavy brows, slightly crooked nose, gray-green eyes, smile lines, silver side-parted hair, tortoiseshell glasses. He is 65. Do not make him younger, older, smoother or slimmer. Early morning in a half-lit home kitchen. He stands at an open cabinet wearing a crisply pressed white dress shirt with nowhere to go, straightening one small glass spice jar in perfectly aligned rows of identical unlabeled jars. Caught in the act, glancing sideways, slightly sheepish. Candid documentary-style photo, natural light, slight grain, true-to-life skin. No readable text anywhere, no logos, no brand names, no other people's faces. Plain gold wedding band on his left hand.",
+  "refs": [
+    "richard/refs/explore/portrait-1.jpg"
+  ],
+  "n": 1,
+  "aspect_ratio": "3:4",
+  "out": "richard/refs/explore/scene-3-spice-rack.jpg"
+}

@@ -1,0 +1,10 @@
+{
+  "kind": "image",
+  "prompt": "Use the man in the reference image. Keep his face exactly the same: heavy brows, slightly crooked nose, gray-green eyes, smile lines, silver side-parted hair, tortoiseshell glasses. He is 65. Do not make him younger, older, smoother or slimmer. He stands in an open garage in soft daylight, gray henley shirt, one hand on the handlebar of a dark green upright bicycle with a wicker basket. Behind him an acoustic guitar with a honey-colored top rests on a wooden stool beside a very tidy workbench. Quietly proud, trying not to show it. Candid documentary-style photo, natural light, slight grain, true-to-life skin. No readable text anywhere, no logos, no brand names, no other people's faces. Plain gold wedding band on his left hand.",
+  "refs": [
+    "richard/refs/explore/portrait-1.jpg"
+  ],
+  "n": 1,
+  "aspect_ratio": "3:4",
+  "out": "richard/refs/explore/scene-4-garage.jpg"
+}

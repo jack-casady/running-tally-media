@@ -1,0 +1,10 @@
+{
+  "kind": "image",
+  "prompt": "Use the man in the reference image. Keep his face exactly the same: heavy brows, slightly crooked nose, gray-green eyes, smile lines, silver side-parted hair, tortoiseshell glasses. He is 65. Do not make him younger, older, smoother or slimmer. He sits in the corner booth of a small-town diner at 6:30 on a winter morning, still dark outside the window. Navy quarter-zip sweater. Both hands around a heavy white coffee mug, mid-conversation, listening with a wry half-smile. Around the table only the sleeves, forearms and hands of other people: a canvas work coat, a plaid flannel cuff, a ring of keys, a shop rag, other mugs. Warm diner light. Candid documentary-style photo, natural light, slight grain, true-to-life skin. No readable text anywhere, no logos, no brand names, no other people's faces. Plain gold wedding band on his left hand.",
+  "refs": [
+    "richard/refs/explore/portrait-1.jpg"
+  ],
+  "n": 1,
+  "aspect_ratio": "3:4",
+  "out": "richard/refs/explore/scene-1-friday-booth.jpg"
+}

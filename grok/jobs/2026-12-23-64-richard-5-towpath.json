@@ -1,0 +1,10 @@
+{
+  "kind": "image",
+  "prompt": "Use the man in the reference image. Keep his face exactly the same: heavy brows, slightly crooked nose, gray-green eyes, smile lines, silver side-parted hair, tortoiseshell glasses. He is 65. Do not make him younger, older, smoother or slimmer. He walks along a canal towpath in upstate New York in late winter, bare trees, still water, low sun. Olive waxed jacket, flat cap, a large brown mixed-breed dog on a leash beside him with one ear up and one ear down. Mid-stride, amused at the dog. Seen from the knees up. Candid documentary-style photo, natural light, slight grain, true-to-life skin. No readable text anywhere, no logos, no brand names, no other people's faces. Plain gold wedding band on his left hand.",
+  "refs": [
+    "richard/refs/explore/portrait-1.jpg"
+  ],
+  "n": 1,
+  "aspect_ratio": "3:4",
+  "out": "richard/refs/explore/scene-5-towpath.jpg"
+}

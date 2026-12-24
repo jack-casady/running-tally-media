@@ -1,0 +1,10 @@
+{
+  "kind": "image",
+  "prompt": "Use the man in the reference image. Keep his face exactly the same: heavy brows, slightly crooked nose, gray-green eyes, smile lines, silver side-parted hair, tortoiseshell glasses. He is 65. Do not make him younger, older, smoother or slimmer. He sits at a worn oak kitchen table in morning window light. Blue oxford shirt, sleeves rolled. A dark green mug, a worn manila travel folder with colored sticky tabs in front of him, his hand hovering just above it as if not quite ready to open it. A second mug and an empty pulled-out chair across from him. He looks at the camera, about to admit something. Candid documentary-style photo, natural light, slight grain, true-to-life skin. No readable text anywhere, no logos, no brand names, no other people's faces. Plain gold wedding band on his left hand.",
+  "refs": [
+    "richard/refs/explore/portrait-1.jpg"
+  ],
+  "n": 1,
+  "aspect_ratio": "3:4",
+  "out": "richard/refs/explore/scene-2-kitchen-table.jpg"
+}
