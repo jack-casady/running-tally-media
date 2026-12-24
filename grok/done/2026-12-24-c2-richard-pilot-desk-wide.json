@@ -1,0 +1,17 @@
+{
+  "kind": "video",
+  "voice": "orion",
+  "start_image": "richard/scenes/pilot/desk.jpg",
+  "start_crop": "16:9",
+  "focus_x": 0.5,
+  "duration": 10,
+  "resolution": "720p",
+  "out": "richard/clips/pilot/desk-wide.mp4",
+  "prompt": "Animate this photograph. Keep his face, age, hair, glasses, clothes and the room exactly as they are. He is a 65-year-old American man. He sets the pencil down, looks into the camera and speaks to an old friend, honest and slightly amused. In the voice <AUDIO_0>, warm, deep, unhurried and reassuring, an American accent with a trusted, fireside, storytelling calm, he says: \"So I ran June's numbers again, with a bucket. It did not rescue her. It helped by about twelve thousand dollars.\" After the last word he tilts his head slightly and stays quiet. Natural blinking and small head movements, lips matching the words. Soft film look, steady camera with a barely noticeable push in. Quiet house, faint room tone only. No music. No on-screen text, captions, or logos. No other people.",
+  "outputs": [
+    "richard/clips/pilot/desk-wide.mp4"
+  ],
+  "cost_usd": 1.41,
+  "model": "grok-imagine-video-1.5",
+  "finished_at": "2026-12-24T03:16:35+00:00"
+}
