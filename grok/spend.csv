@@ -115,3 +115,12 @@ finished_at,job,kind,model,outputs,cost_usd,cost_source
 2026-12-24T03:16:35+00:00,2026-12-24-c2-richard-pilot-desk-wide,video,grok-imagine-video-1.5,richard/clips/pilot/desk-wide.mp4,1.4100,xai
 2026-12-24T03:18:33+00:00,2026-12-24-d0-richard-pilot-short-vo,speech,grok-tts,richard/clips/pilot-vo/9-short.mp3 richard/clips/pilot-vo/9-short.json,0.0066,estimate
 2026-12-24T10:27:02+00:00,2026-12-24-e0-richard-sketch-sample-vo,speech,grok-tts,richard/clips/sketch-vo/sample.mp3 richard/clips/sketch-vo/sample.json,0.0118,estimate
+2026-12-24T10:36:40+00:00,2026-12-24-f-atlas-richard-voice-test,speech,grok-tts,richard/clips/voices/atlas.mp3 richard/clips/voices/atlas.json,0.0123,estimate
+2026-12-24T10:36:43+00:00,2026-12-24-f-castor-richard-voice-test,speech,grok-tts,richard/clips/voices/castor.mp3 richard/clips/voices/castor.json,0.0123,estimate
+2026-12-24T10:36:46+00:00,2026-12-24-f-lux-richard-voice-test,speech,grok-tts,richard/clips/voices/lux.mp3 richard/clips/voices/lux.json,0.0123,estimate
+2026-12-24T10:36:49+00:00,2026-12-24-f-orion-richard-voice-test,speech,grok-tts,richard/clips/voices/orion.mp3 richard/clips/voices/orion.json,0.0123,estimate
+2026-12-24T10:36:52+00:00,2026-12-24-f-perseus-richard-voice-test,speech,grok-tts,richard/clips/voices/perseus.mp3 richard/clips/voices/perseus.json,0.0123,estimate
+2026-12-24T10:36:56+00:00,2026-12-24-f-rex-richard-voice-test,speech,grok-tts,richard/clips/voices/rex.mp3 richard/clips/voices/rex.json,0.0123,estimate
+2026-12-24T10:36:58+00:00,2026-12-24-f-sal-richard-voice-test,speech,grok-tts,richard/clips/voices/sal.mp3 richard/clips/voices/sal.json,0.0123,estimate
+2026-12-24T10:37:01+00:00,2026-12-24-f-sirius-richard-voice-test,speech,grok-tts,richard/clips/voices/sirius.mp3 richard/clips/voices/sirius.json,0.0123,estimate
+2026-12-24T10:37:03+00:00,2026-12-24-f-ursa-richard-voice-test,speech,grok-tts,richard/clips/voices/ursa.mp3 richard/clips/voices/ursa.json,0.0123,estimate

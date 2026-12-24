@@ -1,0 +1,14 @@
+{
+  "kind": "speech",
+  "voice": "orion",
+  "speed": 1.0,
+  "out": "richard/clips/voices/orion.mp3",
+  "prompt": "My first year retired, the market had a bad month. So I put the good coffee back on the shelf. [pause] I could afford the coffee. [chuckle] [pause] Okay, picture two retirees. June, and Ray. Same savings. Same spending. And the same fifteen years of weather. [pause] June's storms come first. Ray's come last. [pause] Every year, they each dip into the jar to live on. But June's dipping while it's raining. And what she takes out then isn't there when the sun comes back. [pause] So, fifteen years on, Ray has about five hundred and twenty-three thousand dollars. [pause] June has about two hundred and eighty-nine. [pause] Same weather. Different order. [pause] That's why I keep two years of groceries somewhere dry. It doesn't change the weather. It just lets me wait it out. [pause] And I bought the good coffee.",
+  "outputs": [
+    "richard/clips/voices/orion.mp3",
+    "richard/clips/voices/orion.json"
+  ],
+  "cost_usd": 0.0123,
+  "model": "grok-tts",
+  "finished_at": "2026-12-24T10:36:49+00:00"
+}
