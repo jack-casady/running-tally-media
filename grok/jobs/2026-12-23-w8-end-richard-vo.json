@@ -1,0 +1,7 @@
+{
+  "kind": "speech",
+  "voice": "orion",
+  "speed": 0.95,
+  "prompt": "I'm back on the first Monday of twenty twenty-seven, and I book Portugal in February. [pause] Diane says she'll believe it when I pack.",
+  "out": "richard/clips/deck-vo/8-end.mp3"
+}

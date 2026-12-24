@@ -1,0 +1,7 @@
+{
+  "kind": "speech",
+  "voice": "orion",
+  "speed": 0.95,
+  "prompt": "Every letter ends with a page from my passbook. What I took out, and what I got back. Diane gets one note, in red pencil. And the last line is blank. That one's for the reader.",
+  "out": "richard/clips/deck-vo/5-passbook.mp3"
+}

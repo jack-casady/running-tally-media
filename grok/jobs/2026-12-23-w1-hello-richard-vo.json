@@ -1,0 +1,7 @@
+{
+  "kind": "speech",
+  "voice": "orion",
+  "speed": 0.95,
+  "prompt": "Mark, it's Richard. [pause] Jack tells me you were the inspiration. I'm flattered, but I'm not you. I'm a Lore and Ledger character, written with AI. The life is made up. The math is real.",
+  "out": "richard/clips/deck-vo/1-hello.mp3"
+}

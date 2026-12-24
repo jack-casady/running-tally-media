@@ -8,7 +8,8 @@ reason. Every request is logged in grok/spend.csv, and no job starts once that
 log plus the job's estimated cost would pass GROK_BUDGET_USD.
 
 Job fields (see grok/README.md for examples):
-  kind          "image" or "video"
+  kind          "image", "video" or "speech" (speech: prompt is the script to read, voice is
+                required, out ends in .mp3; word timings are saved beside it as .json)
   prompt        what to make
   out           where to save it in this repository (.jpg for images, .mp4 for video)
   start_image   video only: repository path of the photo to use as the first frame
@@ -65,6 +66,8 @@ IMAGE_EACH = {
     "grok-imagine-image-quality": {("1k", "low"): 0.05, ("2k", "low"): 0.07},
 }
 INPUT_IMAGE_EACH = 0.01
+
+SPEECH_PER_CHAR = 15 / 1_000_000  # xAI text to speech, $15 per million characters
 
 SPEND_FIELDS = ["finished_at", "job", "kind", "model", "outputs", "cost_usd", "cost_source"]
 
@@ -134,10 +137,15 @@ def log_spend(row):
 
 def settings(job):
     kind = job.get("kind")
-    if kind not in ("image", "video"):
-        raise JobError('kind must be "image" or "video"')
+    if kind not in ("image", "video", "speech"):
+        raise JobError('kind must be "image", "video" or "speech"')
     if not str(job.get("prompt", "")).strip():
         raise JobError("prompt is empty")
+    if kind == "speech":
+        if not job.get("voice"):
+            raise JobError('a speech job must name its "voice" (Tally is ara, Richard is orion)')
+        return dict(kind=kind, model="grok-tts", voice=str(job["voice"]),
+                    estimate=len(job["prompt"]) * SPEECH_PER_CHAR)
     model = job.get("model") or DEFAULT_MODEL[kind]
     refs = job.get("refs") or []
     if not isinstance(refs, list):
@@ -248,6 +256,25 @@ def make_video(client, job, s, out):
     return [out], result.cost_usd
 
 
+def make_speech(client, job, s, out):
+    if out.suffix.lower() != ".mp3":
+        raise JobError("a speech job's out must end in .mp3")
+    response = requests.post(
+        "https://api.x.ai/v1/tts", timeout=180,
+        headers={"Authorization": f"Bearer {os.environ['XAI_API_KEY']}"},
+        json={"text": job["prompt"], "voice_id": s["voice"], "language": "en",
+              "speed": float(job.get("speed", 1.0)), "with_timestamps": True,
+              "output_format": {"codec": "mp3", "sample_rate": 44100, "bit_rate": 192000}})
+    if response.status_code != 200:
+        raise JobError(f"text to speech said {response.status_code}: {response.text[:300]}")
+    data = response.json()
+    out.parent.mkdir(parents=True, exist_ok=True)
+    out.write_bytes(base64.b64decode(data["audio"]))
+    timings = out.with_suffix(".json")
+    timings.write_text(json.dumps({"duration": data.get("duration"), **data.get("audio_timestamps", {})}))
+    return [out, timings], None
+
+
 def write_record(folder, job_file, job, **extra):
     folder.mkdir(parents=True, exist_ok=True)
     record = dict(job, **extra)
@@ -285,7 +312,7 @@ def main():
                 raise JobError(f"budget: ${spent:.2f} spent, this job is about ${s['estimate']:.2f}, "
                                f"the cap is ${BUDGET_USD:.2f}")
             print(f"{job_file.name}: {s['kind']} with {s['model']}, about ${s['estimate']:.2f}")
-            maker = make_image if s["kind"] == "image" else make_video
+            maker = {"image": make_image, "video": make_video, "speech": make_speech}[s["kind"]]
             written, reported = maker(client, job, s, out)
             cost = reported if reported is not None else s["estimate"]
             outputs = [str(p.relative_to(ROOT)) for p in written]

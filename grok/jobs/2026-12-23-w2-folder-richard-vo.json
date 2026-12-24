@@ -1,0 +1,7 @@
+{
+  "kind": "speech",
+  "voice": "orion",
+  "speed": 0.95,
+  "prompt": "Here's my trouble. I spent forty years getting very good at saving. Now I'm learning to spend it on a life, while my knees still work. [pause] My wife, Diane, made this folder. It's Portugal. I said, let's see how the portfolio does. [pause] The portfolio did fine. The folder went in a drawer.",
+  "out": "richard/clips/deck-vo/2-folder.mp3"
+}
