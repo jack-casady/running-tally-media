@@ -1,0 +1,14 @@
+{
+  "kind": "speech",
+  "voice": "orion",
+  "speed": 0.95,
+  "prompt": "Take two retirees. We'll call them June and Ray. These are round numbers I made up, and they're not a suggestion for anybody. [pause] Each one starts with five hundred thousand dollars. Each takes out twenty-five thousand a year to live on. And over fifteen years, they get exactly the same returns. Two bad years, down twenty percent and down ten. Thirteen good ones, up eight percent apiece.",
+  "out": "richard/clips/pilot-vo/2-setup.mp3",
+  "outputs": [
+    "richard/clips/pilot-vo/2-setup.mp3",
+    "richard/clips/pilot-vo/2-setup.json"
+  ],
+  "cost_usd": 0.0059,
+  "model": "grok-tts",
+  "finished_at": "2026-12-24T03:13:30+00:00"
+}

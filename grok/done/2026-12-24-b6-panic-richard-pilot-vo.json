@@ -1,0 +1,14 @@
+{
+  "kind": "speech",
+  "voice": "orion",
+  "speed": 0.95,
+  "prompt": "So a bucket isn't magic. In the good years, that cash mostly sits there while everything else grows. What it protected me from was me. [pause] Suppose June got scared after her second bad year, sold everything, and kept it in cash, earning nothing. She'd run out of money in year fifteen. The drop hurt her. Leaving hurt her more. [pause] That's what my two years buys. When the market fell last spring, I read the headlines like the weather in a city I wasn't visiting. And I bought the good coffee.",
+  "out": "richard/clips/pilot-vo/6-panic.mp3",
+  "outputs": [
+    "richard/clips/pilot-vo/6-panic.mp3",
+    "richard/clips/pilot-vo/6-panic.json"
+  ],
+  "cost_usd": 0.0075,
+  "model": "grok-tts",
+  "finished_at": "2026-12-24T03:13:37+00:00"
+}

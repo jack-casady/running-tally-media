@@ -1,7 +1,0 @@
-{
- "kind": "speech",
- "voice": "orion",
- "speed": 0.95,
- "prompt": "Here's a question to take to your own adviser. If the market dropped the week after I retired, where would my next two years of groceries come from? [pause] How big that number should be is between the two of you. I don't know your life. But you can start today. Add up what one ordinary year costs you. That's your move.",
- "out": "richard/clips/pilot-vo/7-question.mp3"
-}

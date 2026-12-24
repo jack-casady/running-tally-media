@@ -98,3 +98,15 @@ finished_at,job,kind,model,outputs,cost_usd,cost_source
 2026-12-24T02:25:00+00:00,2026-12-23-w6-week-richard-vo,speech,grok-tts,richard/clips/deck-vo/6-week.mp3 richard/clips/deck-vo/6-week.json,0.0026,estimate
 2026-12-24T02:25:01+00:00,2026-12-23-w7-test-richard-vo,speech,grok-tts,richard/clips/deck-vo/7-test.mp3 richard/clips/deck-vo/7-test.json,0.0041,estimate
 2026-12-24T02:25:02+00:00,2026-12-23-w8-end-richard-vo,speech,grok-tts,richard/clips/deck-vo/8-end.mp3 richard/clips/deck-vo/8-end.json,0.0020,estimate
+2026-12-24T03:11:26+00:00,2026-12-24-a0-richard-pilot-coffee-a,image,grok-imagine-image-2.0,richard/scenes/pilot/coffee-a.jpg,0.1000,xai
+2026-12-24T03:11:54+00:00,2026-12-24-a1-richard-pilot-coffee-b,image,grok-imagine-image-2.0,richard/scenes/pilot/coffee-b.jpg,0.1000,xai
+2026-12-24T03:12:25+00:00,2026-12-24-a2-richard-pilot-desk,image,grok-imagine-image-2.0,richard/scenes/pilot/desk.jpg,0.1000,xai
+2026-12-24T03:12:58+00:00,2026-12-24-a3-richard-pilot-market,image,grok-imagine-image-2.0,richard/scenes/pilot/market.jpg,0.1000,xai
+2026-12-24T03:13:29+00:00,2026-12-24-b1-hello-richard-pilot-vo,speech,grok-tts,richard/clips/pilot-vo/1-hello.mp3 richard/clips/pilot-vo/1-hello.json,0.0043,estimate
+2026-12-24T03:13:30+00:00,2026-12-24-b2-setup-richard-pilot-vo,speech,grok-tts,richard/clips/pilot-vo/2-setup.mp3 richard/clips/pilot-vo/2-setup.json,0.0059,estimate
+2026-12-24T03:13:33+00:00,2026-12-24-b3-reveal-richard-pilot-vo,speech,grok-tts,richard/clips/pilot-vo/3-reveal.mp3 richard/clips/pilot-vo/3-reveal.json,0.0042,estimate
+2026-12-24T03:13:34+00:00,2026-12-24-b4-why-richard-pilot-vo,speech,grok-tts,richard/clips/pilot-vo/4-why.mp3 richard/clips/pilot-vo/4-why.json,0.0084,estimate
+2026-12-24T03:13:36+00:00,2026-12-24-b5-buckets-richard-pilot-vo,speech,grok-tts,richard/clips/pilot-vo/5-buckets.mp3 richard/clips/pilot-vo/5-buckets.json,0.0045,estimate
+2026-12-24T03:13:37+00:00,2026-12-24-b6-panic-richard-pilot-vo,speech,grok-tts,richard/clips/pilot-vo/6-panic.mp3 richard/clips/pilot-vo/6-panic.json,0.0075,estimate
+2026-12-24T03:13:39+00:00,2026-12-24-b7-question-richard-pilot-vo,speech,grok-tts,richard/clips/pilot-vo/7-question.mp3 richard/clips/pilot-vo/7-question.json,0.0048,estimate
+2026-12-24T03:13:41+00:00,2026-12-24-b8-passbook-richard-pilot-vo,speech,grok-tts,richard/clips/pilot-vo/8-passbook.mp3 richard/clips/pilot-vo/8-passbook.json,0.0041,estimate

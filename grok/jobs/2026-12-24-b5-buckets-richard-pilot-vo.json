@@ -1,7 +1,0 @@
-{
- "kind": "speech",
- "voice": "orion",
- "speed": 0.95,
- "prompt": "So when my wife and I sat down with our adviser, we split our money in two. Bucket one is about two years of ordinary spending, kept somewhere boring. Bucket two is everything else, and it rides out the weather. When the market drops, the groceries come out of bucket one, and I leave bucket two alone.",
- "out": "richard/clips/pilot-vo/5-buckets.mp3"
-}

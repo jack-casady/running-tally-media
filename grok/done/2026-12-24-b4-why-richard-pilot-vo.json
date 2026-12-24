@@ -1,0 +1,14 @@
+{
+  "kind": "speech",
+  "voice": "orion",
+  "speed": 0.95,
+  "prompt": "So where did it go? June had to sell while prices were down, to pay for ordinary life. Whatever she sold in those years wasn't there for the good years that came after. [pause] And here's the part that surprised me. If neither of them had taken out a dime, they'd have finished at the same number. The order only bites when you're taking money out. [pause] For forty years, a bad market meant I was buying cheap. Then one Friday there's a cake, and you become the seller. The professionals call this sequence of returns risk. I call it bad luck with a calendar.",
+  "out": "richard/clips/pilot-vo/4-why.mp3",
+  "outputs": [
+    "richard/clips/pilot-vo/4-why.mp3",
+    "richard/clips/pilot-vo/4-why.json"
+  ],
+  "cost_usd": 0.0084,
+  "model": "grok-tts",
+  "finished_at": "2026-12-24T03:13:34+00:00"
+}

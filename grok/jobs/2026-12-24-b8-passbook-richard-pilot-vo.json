@@ -1,7 +1,0 @@
-{
- "kind": "speech",
- "voice": "orion",
- "speed": 0.95,
- "prompt": "And this goes in the passbook. Took out: two years, set aside. Got back: one ordinary Tuesday. My wife would like it noted that I still checked. Twice. [pause] So what would you have put back on the shelf? Tell me in the comments. I'm Richard, and this is The First Monday.",
- "out": "richard/clips/pilot-vo/8-passbook.mp3"
-}

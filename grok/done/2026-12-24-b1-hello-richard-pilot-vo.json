@@ -1,0 +1,14 @@
+{
+  "kind": "speech",
+  "voice": "orion",
+  "speed": 0.95,
+  "prompt": "That coffee turns out to be a pretty good way into something nobody explained to me before I retired. A market drop in your first couple of years can hurt a lot more than the same drop later on. [pause] I'm Richard. I'm a character, written with AI. The life is made up. The math is real.",
+  "out": "richard/clips/pilot-vo/1-hello.mp3",
+  "outputs": [
+    "richard/clips/pilot-vo/1-hello.mp3",
+    "richard/clips/pilot-vo/1-hello.json"
+  ],
+  "cost_usd": 0.0043,
+  "model": "grok-tts",
+  "finished_at": "2026-12-24T03:13:29+00:00"
+}
