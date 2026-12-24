@@ -47,7 +47,7 @@ JOBS = GROK / "jobs"
 DONE = GROK / "done"
 FAILED = GROK / "failed"
 SPEND_LOG = GROK / "spend.csv"
-BUDGET_USD = float(os.environ.get("GROK_BUDGET_USD", "40"))
+BUDGET_USD = float(os.environ.get("GROK_BUDGET_USD", "80"))
 TALLY_VOICE = os.environ.get("GROK_VOICE", "ara")  # Jack picked Ara on Dec 3, 2026
 
 DEFAULT_MODEL = {"image": "grok-imagine-image-2.0", "video": "grok-imagine-video-1.5"}

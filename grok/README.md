@@ -18,7 +18,7 @@ Jobs run in file-name order, so start names with the date and a number: `2026-12
 
 ## Spending
 
-Every request is logged in `grok/spend.csv`. The script refuses a job once the log plus that job's estimate would pass $40 (`GROK_BUDGET_USD` in the workflow). Prices used for the estimate, from xAI's pricing page as of December 2026:
+Every request is logged in `grok/spend.csv`. The script refuses a job once the log plus that job's estimate would pass $80 (`GROK_BUDGET_USD` in the workflow). Prices used for the estimate, from xAI's pricing page as of December 2026:
 
 | What | Default model | Price |
 | --- | --- | --- |
