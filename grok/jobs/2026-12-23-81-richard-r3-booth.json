@@ -1,0 +1,10 @@
+{
+  "kind": "image",
+  "n": 1,
+  "aspect_ratio": "3:4",
+  "refs": [
+    "richard/refs/explore/face2-E-clean.jpg"
+  ],
+  "out": "richard/refs/explore/r3-booth.jpg",
+  "prompt": "Use the man in the reference image. Keep his face exactly the same: thin flat gray hair receding at the temples, heavy brows, large ears, crooked nose, jowls, bags under the eyes, age spots, round tortoiseshell glasses. He is an ordinary 65-year-old, not a model. Do not make him younger, smoother, slimmer or more handsome. He sits in the corner booth of a small-town diner at 6:30 on a winter morning, still dark outside the window. Navy quarter-zip sweater. Both hands around a heavy white coffee mug, looking off toward someone beside the camera, listening, mid-conversation, wry half smile. Four other people share the table, seen only as sleeves, forearms and hands from different sides: a man's canvas work coat, a woman's green fleece cuff, a gray work shirt, a woman's denim sleeve. On the table five white mugs, a plate with toast crusts, a ring of keys, a shop rag. Looks like an unposed snapshot by a friend, not a stock photo or an ad. Real unretouched skin, true neutral color, everyday light. No readable text anywhere, no logos, no brand names, no other people's faces. Plain gold wedding band on his left hand only."
+}
