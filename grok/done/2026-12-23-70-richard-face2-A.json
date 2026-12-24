@@ -3,5 +3,11 @@
   "prompt": "An unposed snapshot of an ordinary 65-year-old American man, a retired small-city bank lender from upstate New York. Not a model, not an actor, not handsome in a polished way: the kind of man you would stand behind at the hardware store. Thinning gray hair combed to the side with scalp showing at the crown and a high forehead, soft jaw and a bit of a double chin, slightly bulbous nose, big ears, cheap-looking brown plastic glasses sitting a little crooked, gray-green eyes, small closed-mouth half smile. Average build with a slight belly. Chest-up, facing the camera, plain light blue oxford shirt slightly rumpled, standing in his own kitchen. Taken on a phone by his wife, flat overcast window light, no flattering lighting, no studio look, no background blur glamour. Real unretouched skin: visible pores, age spots, broken capillaries on the nose and cheeks, uneven skin tone, bags under the eyes, loose skin at the neck, a small shaving nick. Slightly asymmetrical face. Ordinary, slightly coffee-stained teeth if they show. No text, no logos, no other people. An invented person who does not resemble any celebrity or public figure.",
   "n": 1,
   "aspect_ratio": "3:4",
-  "out": "richard/refs/explore/face2-A.jpg"
+  "out": "richard/refs/explore/face2-A.jpg",
+  "outputs": [
+    "richard/refs/explore/face2-A.jpg"
+  ],
+  "cost_usd": 0.06,
+  "model": "grok-imagine-image-2.0",
+  "finished_at": "2026-12-24T00:26:27+00:00"
 }

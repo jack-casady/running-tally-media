@@ -6,5 +6,11 @@
   "out": "richard/refs/explore/face2-E.jpg",
   "refs": [
     "richard/refs/explore/portrait-1.jpg"
-  ]
+  ],
+  "outputs": [
+    "richard/refs/explore/face2-E.jpg"
+  ],
+  "cost_usd": 0.07,
+  "model": "grok-imagine-image-2.0",
+  "finished_at": "2026-12-24T00:27:58+00:00"
 }
