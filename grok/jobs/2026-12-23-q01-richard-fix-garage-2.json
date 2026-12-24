@@ -1,0 +1,10 @@
+{
+  "kind": "image",
+  "n": 1,
+  "aspect_ratio": "3:4",
+  "refs": [
+    "richard/refs/explore/nice-garage-a.jpg"
+  ],
+  "out": "richard/refs/explore/fix-garage-2.jpg",
+  "prompt": "Keep this photograph exactly as it is: same man, same face, same expression, same clothes, same pose, same framing, same light. Change only two things: the white walls and beams are clean, smooth and freshly painted, with no specks, stains or peeling; and the guitar headstock is plain dark wood with no lettering or logo, with all six chrome tuning pegs clearly visible, three on each side."
+}
