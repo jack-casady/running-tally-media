@@ -51,3 +51,15 @@ finished_at,job,kind,model,outputs,cost_usd,cost_source
 2026-12-24T00:43:09+00:00,2026-12-23-97-richard-kitchen-table,image,grok-imagine-image-2.0,richard/scenes/kitchen-table.jpg,0.0800,xai
 2026-12-24T00:43:23+00:00,2026-12-23-98-richard-towpath,image,grok-imagine-image-2.0,richard/scenes/towpath.jpg,0.0800,xai
 2026-12-24T00:43:34+00:00,2026-12-23-99-richard-spice-rack,image,grok-imagine-image-2.0,richard/scenes/spice-rack.jpg,0.0800,xai
+2026-12-24T01:27:53+00:00,2026-12-23-n00-richard-nice-portrait-a,image,grok-imagine-image-2.0,richard/refs/explore/nice-portrait-a.jpg,0.0800,xai
+2026-12-24T01:28:03+00:00,2026-12-23-n01-richard-nice-portrait-b,image,grok-imagine-image-2.0,richard/refs/explore/nice-portrait-b.jpg,0.0800,xai
+2026-12-24T01:28:17+00:00,2026-12-23-n02-richard-nice-friday-booth-a,image,grok-imagine-image-2.0,richard/refs/explore/nice-friday-booth-a.jpg,0.0800,xai
+2026-12-24T01:28:33+00:00,2026-12-23-n03-richard-nice-friday-booth-b,image,grok-imagine-image-2.0,richard/refs/explore/nice-friday-booth-b.jpg,0.0800,xai
+2026-12-24T01:28:47+00:00,2026-12-23-n04-richard-nice-kitchen-table-a,image,grok-imagine-image-2.0,richard/refs/explore/nice-kitchen-table-a.jpg,0.0800,xai
+2026-12-24T01:29:01+00:00,2026-12-23-n05-richard-nice-kitchen-table-b,image,grok-imagine-image-2.0,richard/refs/explore/nice-kitchen-table-b.jpg,0.0800,xai
+2026-12-24T01:29:13+00:00,2026-12-23-n06-richard-nice-towpath-a,image,grok-imagine-image-2.0,richard/refs/explore/nice-towpath-a.jpg,0.0800,xai
+2026-12-24T01:29:26+00:00,2026-12-23-n07-richard-nice-towpath-b,image,grok-imagine-image-2.0,richard/refs/explore/nice-towpath-b.jpg,0.0800,xai
+2026-12-24T01:29:41+00:00,2026-12-23-n08-richard-nice-spice-rack-a,image,grok-imagine-image-2.0,richard/refs/explore/nice-spice-rack-a.jpg,0.0800,xai
+2026-12-24T01:29:56+00:00,2026-12-23-n09-richard-nice-spice-rack-b,image,grok-imagine-image-2.0,richard/refs/explore/nice-spice-rack-b.jpg,0.0800,xai
+2026-12-24T01:30:08+00:00,2026-12-23-n10-richard-nice-garage-a,image,grok-imagine-image-2.0,richard/refs/explore/nice-garage-a.jpg,0.0800,xai
+2026-12-24T01:30:20+00:00,2026-12-23-n11-richard-nice-garage-b,image,grok-imagine-image-2.0,richard/refs/explore/nice-garage-b.jpg,0.0800,xai
