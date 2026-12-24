@@ -1,0 +1,19 @@
+{
+  "kind": "image",
+  "model": "grok-imagine-image-quality",
+  "quality": "low",
+  "resolution": "2k",
+  "n": 1,
+  "aspect_ratio": "3:4",
+  "refs": [
+    "richard/refs/id-front.jpg",
+    "richard/refs/id-close.jpg"
+  ],
+  "out": "richard/refs/explore/real2-garage-qual.jpg",
+  "prompt": "A real photograph of one specific man. The reference images show only who he is; do not copy their lighting, sharpness, pose or background. He is 65: thin gray hair receding at the temples, heavy brows, brown eyes, a crooked nose, large ears, soft jowls, round tortoiseshell glasses with natural reflections in the lenses. Late-afternoon sun slants through the open doors of an old white carriage-house garage with a brick floor. He is wiping down the frame of a dark green classic upright bicycle with a tan leather saddle and a wicker basket, one hand on the handlebar, cloth in the other, looking up and out toward the light, quietly pleased. Gray henley, navy chore jacket, dark jeans. Behind him, out of focus, a honey-colored acoustic guitar with a plain headstock stands beside a solid workbench with hand tools. Shot on a medium format film camera with an 80mm lens on Kodak Portra 400, scanned from the negative: gentle contrast, soft highlight rolloff, slightly muted natural color, fine film grain, true shallow focus where only his eyes are sharp and the rest falls off gradually. Skin has natural softness and subtle tonal variation, seen at normal distance, not exaggerated pores or etched wrinkles. An unguarded in-between moment, not posed, slightly imperfect framing. Small real-life imperfections: a creased sleeve, uneven window light, a little everyday clutter. No HDR, no oversharpening, no glossy CGI surfaces, no studio lighting. No readable text, no logos, no other faces. Wedding band on his left hand only.",
+  "outputs": [
+    "richard/refs/explore/real2-garage-qual.jpg"
+  ],
+  "cost_usd": 0.08,
+  "finished_at": "2026-12-24T01:45:17+00:00"
+}
