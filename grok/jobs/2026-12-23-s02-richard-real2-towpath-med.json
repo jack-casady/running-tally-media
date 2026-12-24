@@ -1,0 +1,14 @@
+{
+  "kind": "image",
+  "model": "grok-imagine-image-2.0",
+  "quality": "medium",
+  "resolution": "2k",
+  "n": 1,
+  "aspect_ratio": "3:4",
+  "refs": [
+    "richard/refs/id-front.jpg",
+    "richard/refs/id-close.jpg"
+  ],
+  "out": "richard/refs/explore/real2-towpath-med.jpg",
+  "prompt": "A real photograph of one specific man. The reference images show only who he is; do not copy their lighting, sharpness, pose or background. He is 65: thin gray hair receding at the temples, heavy brows, brown eyes, a crooked nose, large ears, soft jowls, round tortoiseshell glasses with natural reflections in the lenses. Early light on a cold late-winter morning on a historic canal towpath in upstate New York, thin mist on the water, bare sycamores, old brick and clapboard houses soft in the distance. He walks with a long easy stride, seen full length from some distance, looking down at his dog with a half smile. Olive waxed jacket with corduroy collar, charcoal scarf, tweed cap, leather boots with mud on them. A large brown mixed-breed dog on a slack leather leash, one ear up, one ear folded, looking back up at him. Shot on a medium format film camera with an 80mm lens on Kodak Portra 400, scanned from the negative: gentle contrast, soft highlight rolloff, slightly muted natural color, fine film grain, true shallow focus where only his eyes are sharp and the rest falls off gradually. Skin has natural softness and subtle tonal variation, seen at normal distance, not exaggerated pores or etched wrinkles. An unguarded in-between moment, not posed, slightly imperfect framing. Small real-life imperfections: a creased sleeve, uneven window light, a little everyday clutter. No HDR, no oversharpening, no glossy CGI surfaces, no studio lighting. No readable text, no logos, no other faces. Wedding band on his left hand only."
+}
