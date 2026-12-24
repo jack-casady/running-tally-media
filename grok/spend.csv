@@ -63,3 +63,8 @@ finished_at,job,kind,model,outputs,cost_usd,cost_source
 2026-12-24T01:29:56+00:00,2026-12-23-n09-richard-nice-spice-rack-b,image,grok-imagine-image-2.0,richard/refs/explore/nice-spice-rack-b.jpg,0.0800,xai
 2026-12-24T01:30:08+00:00,2026-12-23-n10-richard-nice-garage-a,image,grok-imagine-image-2.0,richard/refs/explore/nice-garage-a.jpg,0.0800,xai
 2026-12-24T01:30:20+00:00,2026-12-23-n11-richard-nice-garage-b,image,grok-imagine-image-2.0,richard/refs/explore/nice-garage-b.jpg,0.0800,xai
+2026-12-24T01:32:03+00:00,2026-12-23-p00-richard-fix-booth-1,image,grok-imagine-image-2.0,richard/refs/explore/fix-booth-1.jpg,0.0700,xai
+2026-12-24T01:32:15+00:00,2026-12-23-p01-richard-fix-booth-2,image,grok-imagine-image-2.0,richard/refs/explore/fix-booth-2.jpg,0.0700,xai
+2026-12-24T01:32:29+00:00,2026-12-23-p02-richard-fix-kitchen-1,image,grok-imagine-image-2.0,richard/refs/explore/fix-kitchen-1.jpg,0.0700,xai
+2026-12-24T01:32:39+00:00,2026-12-23-p03-richard-fix-kitchen-2,image,grok-imagine-image-2.0,richard/refs/explore/fix-kitchen-2.jpg,0.0700,xai
+2026-12-24T01:32:52+00:00,2026-12-23-p04-richard-fix-garage-1,image,grok-imagine-image-2.0,richard/refs/explore/fix-garage-1.jpg,0.0700,xai
