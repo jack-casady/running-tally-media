@@ -1,0 +1,7 @@
+{
+  "kind": "speech",
+  "voice": "altair",
+  "speed": 0.95,
+  "prompt": "I used to think later didn't cost anything. You just leave it in the drawer. But the trip with the hiking boots turns into the trip with the walking shoes. Then the deck chair. The money can wait. My knees have a different calendar. I haven't booked it yet. I'm just telling you, the drawer is open.",
+  "out": "richard/clips/drawer/vo.mp3"
+}
