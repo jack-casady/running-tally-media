@@ -1,0 +1,17 @@
+{
+  "kind": "image",
+  "n": 1,
+  "aspect_ratio": "3:4",
+  "refs": [
+    "richard/refs/anchor.jpg",
+    "richard/refs/anchor-close.jpg"
+  ],
+  "out": "richard/scenes/kitchen-table.jpg",
+  "prompt": "Make a completely new photograph of the man in the reference images. Same person exactly: thin gray hair receding at the temples, heavy brows, brown eyes, crooked nose, large ears, jowls, age spots, bags under the eyes, round tortoiseshell glasses. An ordinary 65-year-old, not a model. Do not make him younger, smoother, slimmer or more handsome. He carries himself with quiet confidence: head upright and not tilted, shoulders open, relaxed forehead, steady eyes. He sits at a clean, well-kept light oak kitchen table with a smooth finish. Cool neutral daylight from an overcast window beside him, no golden or orange tones. A lived-in, tidy kitchen behind him: white cabinets, a kettle, a bowl of clementines, a small plant on the sill. Light blue oxford shirt, sleeves rolled. In front of him a neat, fairly new plain manila folder, a little thick with papers, a few small colored sticky tabs along one edge, his hand resting flat on it as if he has finally decided. A dark green mug beside him. Across the corner of the table a second, cream-colored mug and an empty chair pulled out. He looks straight at the camera with a small sure smile. Looks like an unposed snapshot by a friend, not a stock photo or an ad. Real unretouched skin, true neutral color. No readable text anywhere, no logos, no brand names, no other people's faces. Plain gold wedding band on his left hand only.",
+  "outputs": [
+    "richard/scenes/kitchen-table.jpg"
+  ],
+  "cost_usd": 0.08,
+  "model": "grok-imagine-image-2.0",
+  "finished_at": "2026-12-24T00:43:09+00:00"
+}

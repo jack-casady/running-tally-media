@@ -1,0 +1,17 @@
+{
+  "kind": "image",
+  "n": 1,
+  "aspect_ratio": "3:4",
+  "refs": [
+    "richard/refs/anchor.jpg",
+    "richard/refs/anchor-close.jpg"
+  ],
+  "out": "richard/scenes/garage.jpg",
+  "prompt": "Make a completely new photograph of the man in the reference images. Same person exactly: thin gray hair receding at the temples, heavy brows, brown eyes, crooked nose, large ears, jowls, age spots, bags under the eyes, round tortoiseshell glasses. An ordinary 65-year-old, not a model. Do not make him younger, smoother, slimmer or more handsome. He carries himself with quiet confidence: head upright and not tilted, shoulders open, relaxed forehead, steady eyes. He stands in an open, very tidy home garage in soft overcast daylight, gray henley shirt, standing tall with one hand on the handlebar of a dark green upright bicycle with a wicker basket. Behind him an acoustic guitar with a honey-colored top, six strings, plain unbranded headstock, rests on a wooden stool beside a tidy workbench. Quietly proud. Looks like an unposed snapshot by a friend, not a stock photo or an ad. Real unretouched skin, true neutral color. No readable text anywhere, no logos, no brand names, no other people's faces. Plain gold wedding band on his left hand only.",
+  "outputs": [
+    "richard/scenes/garage.jpg"
+  ],
+  "cost_usd": 0.08,
+  "model": "grok-imagine-image-2.0",
+  "finished_at": "2026-12-24T00:42:43+00:00"
+}
