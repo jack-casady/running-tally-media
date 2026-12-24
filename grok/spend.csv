@@ -89,3 +89,4 @@ finished_at,job,kind,model,outputs,cost_usd,cost_source
 2026-12-24T01:48:42+00:00,2026-12-23-t04-richard-real3-garage-1,image,grok-imagine-image-2.0,richard/refs/explore/real3-garage-1.jpg,0.0900,xai
 2026-12-24T01:50:27+00:00,2026-12-23-u0-richard-real4-towpath-1,image,grok-imagine-image-2.0,richard/refs/explore/real4-towpath-1.jpg,0.0900,xai
 2026-12-24T01:50:47+00:00,2026-12-23-u1-richard-real4-towpath-2,image,grok-imagine-image-2.0,richard/refs/explore/real4-towpath-2.jpg,0.0900,xai
+2026-12-24T02:10:25+00:00,2026-12-23-v0-richard-test-clip,video,grok-imagine-video-1.5,richard/clips/test-1-spice-rack-orion.mp4,1.1300,xai
