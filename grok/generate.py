@@ -143,7 +143,7 @@ def settings(job):
         raise JobError("prompt is empty")
     if kind == "speech":
         if not job.get("voice"):
-            raise JobError('a speech job must name its "voice" (Tally is ara, Richard is orion)')
+            raise JobError('a speech job must name its "voice" (Tally is ara, Richard is altair)')
         return dict(kind=kind, model="grok-tts", voice=str(job["voice"]),
                     estimate=len(job["prompt"]) * SPEECH_PER_CHAR)
     model = job.get("model") or DEFAULT_MODEL[kind]
