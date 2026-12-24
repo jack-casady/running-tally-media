@@ -37,3 +37,6 @@ finished_at,job,kind,model,outputs,cost_usd,cost_source
 2026-12-24T00:27:36+00:00,2026-12-23-73-richard-face2-D,image,grok-imagine-image-2.0,richard/refs/explore/face2-D.jpg,0.0600,xai
 2026-12-24T00:27:58+00:00,2026-12-23-74-richard-face2-E,image,grok-imagine-image-2.0,richard/refs/explore/face2-E.jpg,0.0700,xai
 2026-12-24T00:29:55+00:00,2026-12-23-80-richard-face-e-clean,image,grok-imagine-image-2.0,richard/refs/explore/face2-E-clean.jpg,0.0700,xai
+2026-12-24T00:30:55+00:00,2026-12-23-81-richard-r3-booth,image,grok-imagine-image-2.0,richard/refs/explore/r3-booth.jpg,0.0700,xai
+2026-12-24T00:31:08+00:00,2026-12-23-82-richard-r3-kitchen,image,grok-imagine-image-2.0,richard/refs/explore/r3-kitchen.jpg,0.0700,xai
+2026-12-24T00:31:23+00:00,2026-12-23-83-richard-r3-towpath,image,grok-imagine-image-2.0,richard/refs/explore/r3-towpath.jpg,0.0700,xai
