@@ -3,5 +3,14 @@
   "prompt": "Photorealistic head-and-shoulders portrait of a fictional 65-year-old man, a recently retired small-city banker who is fit and active. Silver hair with some dark left in it, side-parted, slightly overdue for a cut. Deep smile lines, heavy brows, a slightly crooked nose, gray-green eyes, tortoiseshell reading glasses. Clean-shaven. Wry half-smile, as if about to admit something. Light blue oxford shirt, collar open, sleeves rolled. Plain cream wall, soft window daylight. Natural skin texture with real lines and age, no retouched look, not a stock photo or a model. Not resembling any real person or celebrity. No text, no logos.",
   "n": 4,
   "aspect_ratio": "3:4",
-  "out": "richard/refs/explore/portrait.jpg"
+  "out": "richard/refs/explore/portrait.jpg",
+  "outputs": [
+    "richard/refs/explore/portrait-1.jpg",
+    "richard/refs/explore/portrait-2.jpg",
+    "richard/refs/explore/portrait-3.jpg",
+    "richard/refs/explore/portrait-4.jpg"
+  ],
+  "cost_usd": 0.96,
+  "model": "grok-imagine-image-2.0",
+  "finished_at": "2026-12-24T00:14:28+00:00"
 }
