@@ -90,3 +90,11 @@ finished_at,job,kind,model,outputs,cost_usd,cost_source
 2026-12-24T01:50:27+00:00,2026-12-23-u0-richard-real4-towpath-1,image,grok-imagine-image-2.0,richard/refs/explore/real4-towpath-1.jpg,0.0900,xai
 2026-12-24T01:50:47+00:00,2026-12-23-u1-richard-real4-towpath-2,image,grok-imagine-image-2.0,richard/refs/explore/real4-towpath-2.jpg,0.0900,xai
 2026-12-24T02:10:25+00:00,2026-12-23-v0-richard-test-clip,video,grok-imagine-video-1.5,richard/clips/test-1-spice-rack-orion.mp4,1.1300,xai
+2026-12-24T02:24:54+00:00,2026-12-23-w1-hello-richard-vo,speech,grok-tts,richard/clips/deck-vo/1-hello.mp3 richard/clips/deck-vo/1-hello.json,0.0028,estimate
+2026-12-24T02:24:55+00:00,2026-12-23-w2-folder-richard-vo,speech,grok-tts,richard/clips/deck-vo/2-folder.mp3 richard/clips/deck-vo/2-folder.json,0.0044,estimate
+2026-12-24T02:24:56+00:00,2026-12-23-w3-bridge-richard-vo,speech,grok-tts,richard/clips/deck-vo/3-bridge.mp3 richard/clips/deck-vo/3-bridge.json,0.0030,estimate
+2026-12-24T02:24:57+00:00,2026-12-23-w4-crew-richard-vo,speech,grok-tts,richard/clips/deck-vo/4-crew.mp3 richard/clips/deck-vo/4-crew.json,0.0028,estimate
+2026-12-24T02:24:58+00:00,2026-12-23-w5-passbook-richard-vo,speech,grok-tts,richard/clips/deck-vo/5-passbook.mp3 richard/clips/deck-vo/5-passbook.json,0.0026,estimate
+2026-12-24T02:25:00+00:00,2026-12-23-w6-week-richard-vo,speech,grok-tts,richard/clips/deck-vo/6-week.mp3 richard/clips/deck-vo/6-week.json,0.0026,estimate
+2026-12-24T02:25:01+00:00,2026-12-23-w7-test-richard-vo,speech,grok-tts,richard/clips/deck-vo/7-test.mp3 richard/clips/deck-vo/7-test.json,0.0041,estimate
+2026-12-24T02:25:02+00:00,2026-12-23-w8-end-richard-vo,speech,grok-tts,richard/clips/deck-vo/8-end.mp3 richard/clips/deck-vo/8-end.json,0.0020,estimate

@@ -3,5 +3,12 @@
   "voice": "orion",
   "speed": 0.95,
   "prompt": "In January, I get my week back. A letter on Monday. A short video on Wednesday. A question on Friday. Facebook is where I'll meet people. Substack is where they'll subscribe.",
-  "out": "richard/clips/deck-vo/6-week.mp3"
+  "out": "richard/clips/deck-vo/6-week.mp3",
+  "outputs": [
+    "richard/clips/deck-vo/6-week.mp3",
+    "richard/clips/deck-vo/6-week.json"
+  ],
+  "cost_usd": 0.0026,
+  "model": "grok-tts",
+  "finished_at": "2026-12-24T02:25:00+00:00"
 }

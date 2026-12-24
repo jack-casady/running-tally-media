@@ -3,5 +3,12 @@
   "voice": "orion",
   "speed": 0.95,
   "prompt": "Give me eight weeks. We're looking for twenty-five new subscribers from outside the team, half of every video watched, and strangers answering at least half of my Friday questions. The cost is about seventy-five dollars. [pause] I've turned down loans with less information.",
-  "out": "richard/clips/deck-vo/7-test.mp3"
+  "out": "richard/clips/deck-vo/7-test.mp3",
+  "outputs": [
+    "richard/clips/deck-vo/7-test.mp3",
+    "richard/clips/deck-vo/7-test.json"
+  ],
+  "cost_usd": 0.0041,
+  "model": "grok-tts",
+  "finished_at": "2026-12-24T02:25:01+00:00"
 }

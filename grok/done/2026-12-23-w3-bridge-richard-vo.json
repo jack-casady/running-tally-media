@@ -3,5 +3,12 @@
   "voice": "orion",
   "speed": 0.95,
   "prompt": "So that's what I write about. One bridge, from a paycheck to none, and from penny-pinching to spending on experiences, smartly. Right now I'm about here, somewhere between a bicycle and a plane ticket.",
-  "out": "richard/clips/deck-vo/3-bridge.mp3"
+  "out": "richard/clips/deck-vo/3-bridge.mp3",
+  "outputs": [
+    "richard/clips/deck-vo/3-bridge.mp3",
+    "richard/clips/deck-vo/3-bridge.json"
+  ],
+  "cost_usd": 0.003,
+  "model": "grok-tts",
+  "finished_at": "2026-12-24T02:24:56+00:00"
 }

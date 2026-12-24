@@ -3,5 +3,12 @@
   "voice": "orion",
   "speed": 0.95,
   "prompt": "Fridays at six thirty, I have breakfast with four people who own shops. I'm the only one without one. I turned Stan down for a loan in nineteen ninety-eight. [pause] He brings it up weekly.",
-  "out": "richard/clips/deck-vo/4-crew.mp3"
+  "out": "richard/clips/deck-vo/4-crew.mp3",
+  "outputs": [
+    "richard/clips/deck-vo/4-crew.mp3",
+    "richard/clips/deck-vo/4-crew.json"
+  ],
+  "cost_usd": 0.0028,
+  "model": "grok-tts",
+  "finished_at": "2026-12-24T02:24:57+00:00"
 }

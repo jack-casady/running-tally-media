@@ -3,5 +3,12 @@
   "voice": "orion",
   "speed": 0.95,
   "prompt": "Every letter ends with a page from my passbook. What I took out, and what I got back. Diane gets one note, in red pencil. And the last line is blank. That one's for the reader.",
-  "out": "richard/clips/deck-vo/5-passbook.mp3"
+  "out": "richard/clips/deck-vo/5-passbook.mp3",
+  "outputs": [
+    "richard/clips/deck-vo/5-passbook.mp3",
+    "richard/clips/deck-vo/5-passbook.json"
+  ],
+  "cost_usd": 0.0026,
+  "model": "grok-tts",
+  "finished_at": "2026-12-24T02:24:58+00:00"
 }
