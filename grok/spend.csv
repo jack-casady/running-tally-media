@@ -124,3 +124,13 @@ finished_at,job,kind,model,outputs,cost_usd,cost_source
 2026-12-24T10:36:58+00:00,2026-12-24-f-sal-richard-voice-test,speech,grok-tts,richard/clips/voices/sal.mp3 richard/clips/voices/sal.json,0.0123,estimate
 2026-12-24T10:37:01+00:00,2026-12-24-f-sirius-richard-voice-test,speech,grok-tts,richard/clips/voices/sirius.mp3 richard/clips/voices/sirius.json,0.0123,estimate
 2026-12-24T10:37:03+00:00,2026-12-24-f-ursa-richard-voice-test,speech,grok-tts,richard/clips/voices/ursa.mp3 richard/clips/voices/ursa.json,0.0123,estimate
+2026-12-24T10:42:46+00:00,2026-12-24-g-altair-richard-voice-test,speech,grok-tts,richard/clips/voices/altair.mp3 richard/clips/voices/altair.json,0.0123,estimate
+2026-12-24T10:42:49+00:00,2026-12-24-g-cosmo-richard-voice-test,speech,grok-tts,richard/clips/voices/cosmo.mp3 richard/clips/voices/cosmo.json,0.0123,estimate
+2026-12-24T10:42:52+00:00,2026-12-24-g-helios-richard-voice-test,speech,grok-tts,richard/clips/voices/helios.mp3 richard/clips/voices/helios.json,0.0123,estimate
+2026-12-24T10:42:54+00:00,2026-12-24-g-kepler-richard-voice-test,speech,grok-tts,richard/clips/voices/kepler.mp3 richard/clips/voices/kepler.json,0.0123,estimate
+2026-12-24T10:42:57+00:00,2026-12-24-g-leo-richard-voice-test,speech,grok-tts,richard/clips/voices/leo.mp3 richard/clips/voices/leo.json,0.0123,estimate
+2026-12-24T10:43:00+00:00,2026-12-24-g-lux-lower-richard-voice-test,speech,grok-tts,richard/clips/voices/lux-lower.mp3 richard/clips/voices/lux-lower.json,0.0127,estimate
+2026-12-24T10:43:03+00:00,2026-12-24-g-lux-slower-richard-voice-test,speech,grok-tts,richard/clips/voices/lux-slower.mp3 richard/clips/voices/lux-slower.json,0.0123,estimate
+2026-12-24T10:43:06+00:00,2026-12-24-g-lux-soft-richard-voice-test,speech,grok-tts,richard/clips/voices/lux-soft.mp3 richard/clips/voices/lux-soft.json,0.0125,estimate
+2026-12-24T10:43:08+00:00,2026-12-24-g-naksh-richard-voice-test,speech,grok-tts,richard/clips/voices/naksh.mp3 richard/clips/voices/naksh.json,0.0123,estimate
+2026-12-24T10:43:11+00:00,2026-12-24-g-zagan-richard-voice-test,speech,grok-tts,richard/clips/voices/zagan.mp3 richard/clips/voices/zagan.json,0.0123,estimate
