@@ -44,3 +44,5 @@ finished_at,job,kind,model,outputs,cost_usd,cost_source
 2026-12-24T00:32:56+00:00,2026-12-23-91-richard-r4-booth-D,image,grok-imagine-image-2.0,richard/refs/explore/r4-booth-D.jpg,0.0700,xai
 2026-12-24T00:39:37+00:00,2026-12-23-92-richard-anchor-a,image,grok-imagine-image-2.0,richard/refs/explore/anchor-a.jpg,0.0700,xai
 2026-12-24T00:39:49+00:00,2026-12-23-93-richard-anchor-b,image,grok-imagine-image-2.0,richard/refs/explore/anchor-b.jpg,0.0700,xai
+2026-12-24T00:40:53+00:00,2026-12-23-94-richard-anchor-c,image,grok-imagine-image-2.0,richard/refs/explore/anchor-c.jpg,0.0800,xai
+2026-12-24T00:41:05+00:00,2026-12-23-95-richard-anchor-d,image,grok-imagine-image-2.0,richard/refs/explore/anchor-d.jpg,0.0800,xai

@@ -1,0 +1,17 @@
+{
+  "kind": "image",
+  "n": 1,
+  "aspect_ratio": "3:4",
+  "refs": [
+    "richard/refs/explore/anchor-a.jpg",
+    "richard/refs/explore/r3-kitchen.jpg"
+  ],
+  "out": "richard/refs/explore/anchor-d.jpg",
+  "prompt": "Make a completely new photograph, new pose and new framing, of the man in the reference images. Same person exactly: thin gray hair receding at the temples, heavy brows, brown eyes, crooked nose, large ears, jowls, age spots, bags under the eyes, round tortoiseshell glasses. He is an ordinary 65-year-old, not a model. Do not make him younger, smoother, slimmer or more handsome. Waist-up, leaning back easily against a kitchen counter, camera at eye level. Head upright and vertical, not tilted, chin slightly lifted, shoulders open, one hand resting on the counter edge and the other holding a dark green mug at his waist. Relaxed forehead, direct steady gaze into the lens, easy confident closed-mouth smile with a little mischief. Light blue oxford shirt, sleeves rolled once. Unretouched snapshot, cool neutral overcast window light, real skin texture. Gold wedding band on his left hand. No text, no logos, no other people.",
+  "outputs": [
+    "richard/refs/explore/anchor-d.jpg"
+  ],
+  "cost_usd": 0.08,
+  "model": "grok-imagine-image-2.0",
+  "finished_at": "2026-12-24T00:41:05+00:00"
+}
