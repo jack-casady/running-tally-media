@@ -68,3 +68,5 @@ finished_at,job,kind,model,outputs,cost_usd,cost_source
 2026-12-24T01:32:29+00:00,2026-12-23-p02-richard-fix-kitchen-1,image,grok-imagine-image-2.0,richard/refs/explore/fix-kitchen-1.jpg,0.0700,xai
 2026-12-24T01:32:39+00:00,2026-12-23-p03-richard-fix-kitchen-2,image,grok-imagine-image-2.0,richard/refs/explore/fix-kitchen-2.jpg,0.0700,xai
 2026-12-24T01:32:52+00:00,2026-12-23-p04-richard-fix-garage-1,image,grok-imagine-image-2.0,richard/refs/explore/fix-garage-1.jpg,0.0700,xai
+2026-12-24T01:34:22+00:00,2026-12-23-q01-richard-fix-garage-2,image,grok-imagine-image-2.0,richard/refs/explore/fix-garage-2.jpg,0.0700,xai
+2026-12-24T01:34:36+00:00,2026-12-23-q02-richard-fix-garage-3,image,grok-imagine-image-2.0,richard/refs/explore/fix-garage-3.jpg,0.0700,xai
