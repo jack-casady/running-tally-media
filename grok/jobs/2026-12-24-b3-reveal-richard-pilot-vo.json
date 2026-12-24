@@ -1,0 +1,7 @@
+{
+ "kind": "speech",
+ "voice": "orion",
+ "speed": 0.95,
+ "prompt": "There's just one difference. June gets her two bad years first. Ray gets his last. [pause] Same returns. Same average. Different order. [pause] After fifteen years, Ray has about five hundred and twenty-three thousand dollars. [pause] June has about two hundred and eighty-nine.",
+ "out": "richard/clips/pilot-vo/3-reveal.mp3"
+}
