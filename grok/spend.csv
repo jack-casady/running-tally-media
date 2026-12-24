@@ -113,3 +113,4 @@ finished_at,job,kind,model,outputs,cost_usd,cost_source
 2026-12-24T03:14:57+00:00,2026-12-24-c0-richard-pilot-coffee-wide,video,grok-imagine-video-1.5,richard/clips/pilot/coffee-wide.mp4,1.4100,xai
 2026-12-24T03:15:47+00:00,2026-12-24-c1-richard-pilot-coffee-tall,video,grok-imagine-video-1.5,richard/clips/pilot/coffee-tall.mp4,1.4100,xai
 2026-12-24T03:16:35+00:00,2026-12-24-c2-richard-pilot-desk-wide,video,grok-imagine-video-1.5,richard/clips/pilot/desk-wide.mp4,1.4100,xai
+2026-12-24T03:18:33+00:00,2026-12-24-d0-richard-pilot-short-vo,speech,grok-tts,richard/clips/pilot-vo/9-short.mp3 richard/clips/pilot-vo/9-short.json,0.0066,estimate
