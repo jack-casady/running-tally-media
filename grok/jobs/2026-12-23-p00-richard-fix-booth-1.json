@@ -1,0 +1,10 @@
+{
+  "kind": "image",
+  "n": 1,
+  "aspect_ratio": "3:4",
+  "refs": [
+    "richard/refs/explore/nice-friday-booth-b.jpg"
+  ],
+  "out": "richard/refs/explore/fix-booth-1.jpg",
+  "prompt": "Keep this photograph exactly as it is: same man, same face, same expression, same clothes, same pose, same framing, same light on him. Change only this: outside the windows it is still dark, deep blue pre-dawn at 6:30 in winter, with gentle snow, a street lamp and a few softly lit shop windows with no lettering. The diner interior is lit only by its warm globe lamps. Replace the framed pictures on the wall with plain mirrors. No readable text."
+}
