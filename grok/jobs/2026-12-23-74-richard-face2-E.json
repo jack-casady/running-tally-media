@@ -1,0 +1,10 @@
+{
+  "kind": "image",
+  "prompt": "Use the man in the reference image as a starting point, but make him an ordinary person instead of a model. Same eyes, crooked nose, heavy brows and tortoiseshell glasses. Thinner, flatter gray hair receding at the temples, softer jaw with jowls, puffier under the eyes, fuller face, about fifteen pounds heavier, larger ears. Chest-up, facing the camera, plain light blue oxford shirt slightly rumpled, standing in his own kitchen. Taken on a phone by his wife, flat overcast window light, no flattering lighting, no studio look, no background blur glamour. Real unretouched skin: visible pores, age spots, broken capillaries on the nose and cheeks, uneven skin tone, bags under the eyes, loose skin at the neck, a small shaving nick. Slightly asymmetrical face. Ordinary, slightly coffee-stained teeth if they show. No text, no logos, no other people. An invented person who does not resemble any celebrity or public figure.",
+  "n": 1,
+  "aspect_ratio": "3:4",
+  "out": "richard/refs/explore/face2-E.jpg",
+  "refs": [
+    "richard/refs/explore/portrait-1.jpg"
+  ]
+}
