@@ -1,0 +1,11 @@
+{
+  "kind": "video",
+  "voice": "orion",
+  "start_image": "richard/scenes/spice-rack.jpg",
+  "start_crop": "9:16",
+  "focus_x": 0.5,
+  "duration": 8,
+  "resolution": "720p",
+  "out": "richard/clips/test-1-spice-rack-orion.mp4",
+  "prompt": "Animate this photograph. Keep his face, age, hair, glasses, white shirt and the pantry exactly as they are. He is a 65-year-old American man. He finishes nudging the spice jar into line, lets go of it, looks into the camera with dry good humor and speaks to an old friend. In the voice <AUDIO_0>, warm, deep, unhurried and reassuring, an American accent with a trusted, fireside, storytelling calm, he says: \"I retired on a Friday. By the next Friday... I had alphabetized the spices.\" After the last word he glances back at the jars, then gives a small rueful smile and stays quiet. Natural blinking and small head movements, lips matching the words. Soft film look, steady camera with a barely noticeable push in. Quiet early-morning house, faint room tone only. No music. No on-screen text, captions, or logos. No other people."
+}
