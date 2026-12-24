@@ -1,0 +1,16 @@
+{
+  "kind": "image",
+  "n": 1,
+  "aspect_ratio": "3:4",
+  "refs": [
+    "richard/refs/explore/face2-D.jpg"
+  ],
+  "out": "richard/refs/explore/r4-booth-D.jpg",
+  "prompt": "Use the man in the reference image. Keep his face exactly the same: coarse salt-and-pepper hair needing a cut, square tired face, heavy brows, crooked nose, jowls, bags under the eyes, tortoiseshell glasses. Remove the red mark on his neck. He is an ordinary 65-year-old, not a model. Do not make him younger, smoother, slimmer or more handsome. He sits in the corner booth of a small-town diner at 6:30 on a winter morning, still dark outside. Navy quarter-zip sweater, both hands around a heavy white coffee mug, mid-conversation, wry half smile. Four other people share the table, seen only as sleeves, forearms and hands: a man's tan canvas work coat, a man's gray work shirt, a green fleece sleeve, a denim sleeve. Five white mugs, a plate of toast, a ring of keys, a shop rag. Plain gold wedding band on his left hand. Every mug is filled with dark black coffee. The hands coming out of the green fleece sleeve and the denim sleeve are clearly women's hands, in their fifties, smaller and slimmer, short plain nails. Unposed snapshot by a friend, not a stock photo. Real unretouched skin, neutral color. No readable text, no logos, no other people's faces.",
+  "outputs": [
+    "richard/refs/explore/r4-booth-D.jpg"
+  ],
+  "cost_usd": 0.07,
+  "model": "grok-imagine-image-2.0",
+  "finished_at": "2026-12-24T00:32:56+00:00"
+}

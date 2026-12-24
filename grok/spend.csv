@@ -40,3 +40,5 @@ finished_at,job,kind,model,outputs,cost_usd,cost_source
 2026-12-24T00:30:55+00:00,2026-12-23-81-richard-r3-booth,image,grok-imagine-image-2.0,richard/refs/explore/r3-booth.jpg,0.0700,xai
 2026-12-24T00:31:08+00:00,2026-12-23-82-richard-r3-kitchen,image,grok-imagine-image-2.0,richard/refs/explore/r3-kitchen.jpg,0.0700,xai
 2026-12-24T00:31:23+00:00,2026-12-23-83-richard-r3-towpath,image,grok-imagine-image-2.0,richard/refs/explore/r3-towpath.jpg,0.0700,xai
+2026-12-24T00:32:43+00:00,2026-12-23-90-richard-r4-booth-E,image,grok-imagine-image-2.0,richard/refs/explore/r4-booth-E.jpg,0.0700,xai
+2026-12-24T00:32:56+00:00,2026-12-23-91-richard-r4-booth-D,image,grok-imagine-image-2.0,richard/refs/explore/r4-booth-D.jpg,0.0700,xai
