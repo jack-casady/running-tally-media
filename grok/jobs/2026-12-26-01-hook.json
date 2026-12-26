@@ -1,0 +1,9 @@
+{
+  "kind": "video",
+  "prompt": "Animate this photo. Keep her face, hair, outfit, and the setting exactly as they are. She taps two fingers once on the closed notebook, looks into the camera and gives a small, dry half-smile with a slight shake of her head. She says, in the voice <AUDIO_0>, warm, dry and unhurried: \"Holiday sales rose five point seven percent. My card charges twenty-four percent. Here's what January costs.\" Natural handheld phone-camera feel, like a video she filmed herself at her kitchen table in the evening, with a very slow push in. Quiet apartment room tone with a faint radiator hiss only. No music. No on-screen text, captions, subtitles, or logos.",
+  "start_image": "grok/refs/sets/kitchen-radiator.jpg",
+  "start_crop": "9:16",
+  "duration": 7,
+  "resolution": "720p",
+  "out": "news/2026-12-26/grok-hook.mp4"
+}
