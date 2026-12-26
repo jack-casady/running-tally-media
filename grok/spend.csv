@@ -138,3 +138,4 @@ finished_at,job,kind,model,outputs,cost_usd,cost_source
 2026-12-24T11:23:53+00:00,2026-12-24-r-xmas-note,image,grok-imagine-image-2.0,richard/christmas/richard_christmas_note_v1-1.jpg richard/christmas/richard_christmas_note_v1-2.jpg,0.3600,xai
 2026-12-24T14:00:55+00:00,2026-12-24-s-drawer-vo,speech,grok-tts,richard/clips/drawer/vo.mp3 richard/clips/drawer/vo.json,0.0045,estimate
 2026-12-26T12:45:38+00:00,2026-12-26-01-hook,video,grok-imagine-video-1.5,news/2026-12-26/grok-hook.mp4,0.9900,xai
+2026-12-26T12:47:54+00:00,2026-12-26-02-hook-retry,video,grok-imagine-video-1.5,news/2026-12-26/grok-hook.mp4,0.9900,xai
